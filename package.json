@@ -1,0 +1,20 @@
+{
+  "name": "fundus-station",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "浏览器内眼底照片球面拼接与糖网阅片系统 (TypeScript + WebGL2 + Web Worker + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --no-warnings tests/run-all.ts",
+    "e2e": "node --experimental-strip-types --no-warnings tests/run-e2e.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

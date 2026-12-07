@@ -13,6 +13,15 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
+tmp-*.log
+tmp-debug/
+tmp-e2e/
+tmp-e2e-routes/
+tmp-e2e-core/
+tmp-e2e-profile/
+tmp-pptr-test.mjs
+tmp-*.flag
 __pycache__/
 .venv/
 venv/

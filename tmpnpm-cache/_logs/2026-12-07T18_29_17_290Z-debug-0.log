@@ -1,0 +1,19 @@
+0 verbose cli D:\install\work\nodejs\node.exe D:\install\work\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:D:\install\work\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm run build
+8 verbose argv "run" "build"
+9 verbose logfile logs-max:10 dir:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T18_29_17_290Z-
+10 verbose logfile D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T18_29_17_290Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd D:\work\biaozhu\userFeedBack\task-data\45006\workspace
+14 verbose os Windows_NT 10.0.26200
+15 verbose node v22.21.0
+16 verbose npm  v10.9.4
+17 verbose exit 0
+18 info ok

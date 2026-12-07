@@ -1,0 +1,867 @@
+0 verbose cli D:\install\work\nodejs\node.exe D:\install\work\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:D:\install\work\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T16_13_09_780Z-
+10 verbose logfile D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T16_13_09_780Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest tsx@^4.19.2
+15 silly packumentCache full:https://registry.npmmirror.com/tsx cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/tsx 764ms (cache revalidated)
+17 silly packumentCache full:https://registry.npmmirror.com/tsx set size:366284 disposed:false
+18 silly fetch manifest typescript@^5.6.3
+19 silly packumentCache full:https://registry.npmmirror.com/typescript cache-miss
+20 http fetch GET 200 https://registry.npmmirror.com/typescript 697ms (cache miss)
+21 silly packumentCache full:https://registry.npmmirror.com/typescript set size:1764138 disposed:false
+22 silly fetch manifest vite@^5.4.11
+23 silly packumentCache full:https://registry.npmmirror.com/vite cache-miss
+24 http fetch GET 200 https://registry.npmmirror.com/vite 1111ms (cache miss)
+25 silly packumentCache full:https://registry.npmmirror.com/vite set size:6268280 disposed:false
+26 silly fetch manifest @types/node@^18.0.0 || >=20.0.0
+27 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode cache-miss
+28 http fetch GET 200 https://registry.npmmirror.com/@types%2fnode 1870ms (cache revalidated)
+29 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode set size:10476297 disposed:false
+30 silly fetch manifest less@*
+31 silly packumentCache full:https://registry.npmmirror.com/less cache-miss
+32 http fetch GET 200 https://registry.npmmirror.com/less 643ms (cache miss)
+33 silly packumentCache full:https://registry.npmmirror.com/less set size:69430 disposed:false
+34 silly fetch manifest lightningcss@^1.21.0
+35 silly packumentCache full:https://registry.npmmirror.com/lightningcss cache-miss
+36 http fetch GET 200 https://registry.npmmirror.com/lightningcss 620ms (cache miss)
+37 silly packumentCache full:https://registry.npmmirror.com/lightningcss set size:32915 disposed:false
+38 silly fetch manifest sass@*
+39 silly packumentCache full:https://registry.npmmirror.com/sass cache-miss
+40 http fetch GET 200 https://registry.npmmirror.com/sass 742ms (cache miss)
+41 silly packumentCache full:https://registry.npmmirror.com/sass set size:135002 disposed:false
+42 silly fetch manifest sass-embedded@*
+43 silly packumentCache full:https://registry.npmmirror.com/sass-embedded cache-miss
+44 http fetch GET 200 https://registry.npmmirror.com/sass-embedded 7023ms (cache miss)
+45 silly packumentCache full:https://registry.npmmirror.com/sass-embedded set size:84375 disposed:false
+46 silly fetch manifest stylus@*
+47 silly packumentCache full:https://registry.npmmirror.com/stylus cache-miss
+48 http fetch GET 200 https://registry.npmmirror.com/stylus 1095ms (cache miss)
+49 silly packumentCache full:https://registry.npmmirror.com/stylus set size:65242 disposed:false
+50 silly fetch manifest sugarss@*
+51 silly packumentCache full:https://registry.npmmirror.com/sugarss cache-miss
+52 http fetch GET 200 https://registry.npmmirror.com/sugarss 2835ms (cache miss)
+53 silly packumentCache full:https://registry.npmmirror.com/sugarss set size:9060 disposed:false
+54 silly fetch manifest postcss@^8.3.3
+55 silly packumentCache full:https://registry.npmmirror.com/postcss cache-miss
+56 http fetch GET 200 https://registry.npmmirror.com/postcss 671ms (cache miss)
+57 silly packumentCache full:https://registry.npmmirror.com/postcss set size:106400 disposed:false
+58 silly fetch manifest terser@^5.4.0
+59 silly packumentCache full:https://registry.npmmirror.com/terser cache-miss
+60 http fetch GET 200 https://registry.npmmirror.com/terser 1110ms (cache miss)
+61 silly packumentCache full:https://registry.npmmirror.com/terser set size:117455 disposed:false
+62 silly placeDep ROOT tsx@4.23.15 OK for: fundus-mosaic-studio@1.0.0 want: ^4.19.2
+63 silly placeDep ROOT typescript@5.9.3 OK for: fundus-mosaic-studio@1.0.0 want: ^5.6.3
+64 silly placeDep ROOT vite@5.4.21 OK for: fundus-mosaic-studio@1.0.0 want: ^5.4.11
+65 silly fetch manifest esbuild@~0.28.0
+66 silly packumentCache full:https://registry.npmmirror.com/esbuild cache-miss
+67 silly fetch manifest fsevents@~2.3.3
+68 silly packumentCache full:https://registry.npmmirror.com/fsevents cache-miss
+69 silly fetch manifest esbuild@^0.21.3
+70 silly packumentCache full:https://registry.npmmirror.com/esbuild cache-miss
+71 silly fetch manifest postcss@^8.4.43
+72 silly packumentCache full:https://registry.npmmirror.com/postcss cache-hit
+73 silly fetch manifest rollup@^4.20.0
+74 silly packumentCache full:https://registry.npmmirror.com/rollup cache-miss
+75 silly fetch manifest fsevents@~2.3.3
+76 silly packumentCache full:https://registry.npmmirror.com/fsevents cache-miss
+77 http fetch GET 200 https://registry.npmmirror.com/esbuild 4053ms (cache revalidated)
+78 silly packumentCache full:https://registry.npmmirror.com/esbuild set size:1015340 disposed:false
+79 http fetch GET 200 https://registry.npmmirror.com/esbuild 4063ms (cache revalidated)
+80 silly packumentCache full:https://registry.npmmirror.com/esbuild set size:1015340 disposed:false
+81 http fetch GET 200 https://registry.npmmirror.com/fsevents 4252ms (cache revalidated)
+82 silly packumentCache full:https://registry.npmmirror.com/fsevents set size:122258 disposed:false
+83 http fetch GET 200 https://registry.npmmirror.com/fsevents 4254ms (cache revalidated)
+84 silly packumentCache full:https://registry.npmmirror.com/fsevents set size:122258 disposed:false
+85 silly packumentCache full:https://registry.npmmirror.com/fsevents dispose
+86 http fetch GET 200 https://registry.npmmirror.com/rollup 5162ms (cache miss)
+87 silly packumentCache full:https://registry.npmmirror.com/rollup set size:771326 disposed:false
+88 silly placeDep ROOT esbuild@0.28.2 OK for: tsx@4.23.15 want: ~0.28.0
+89 silly placeDep ROOT fsevents@2.3.3 OK for: tsx@4.23.15 want: ~2.3.3
+90 silly fetch manifest @esbuild/aix-ppc64@0.28.2
+91 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2faix-ppc64 cache-miss
+92 silly fetch manifest @esbuild/linux-arm@0.28.2
+93 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm cache-miss
+94 silly fetch manifest @esbuild/linux-x64@0.28.2
+95 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-x64 cache-miss
+96 silly fetch manifest @esbuild/sunos-x64@0.28.2
+97 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fsunos-x64 cache-miss
+98 silly fetch manifest @esbuild/win32-x64@0.28.2
+99 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-x64 cache-miss
+100 silly fetch manifest @esbuild/darwin-x64@0.28.2
+101 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-x64 cache-miss
+102 silly fetch manifest @esbuild/linux-ia32@0.28.2
+103 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ia32 cache-miss
+104 silly fetch manifest @esbuild/netbsd-x64@0.28.2
+105 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 cache-miss
+106 silly fetch manifest @esbuild/win32-ia32@0.28.2
+107 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-ia32 cache-miss
+108 silly fetch manifest @esbuild/android-arm@0.28.2
+109 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm cache-miss
+110 silly fetch manifest @esbuild/android-x64@0.28.2
+111 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-x64 cache-miss
+112 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm 5621ms (cache revalidated)
+113 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm set size:211954 disposed:false
+114 silly fetch manifest @esbuild/freebsd-x64@0.28.2
+115 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 cache-miss
+116 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fsunos-x64 5634ms (cache revalidated)
+117 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fsunos-x64 set size:212545 disposed:false
+118 silly fetch manifest @esbuild/linux-arm64@0.28.2
+119 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm64 cache-miss
+120 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ia32 5710ms (cache revalidated)
+121 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ia32 set size:212983 disposed:false
+122 silly fetch manifest @esbuild/linux-ppc64@0.28.2
+123 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ppc64 cache-miss
+124 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-x64 5712ms (cache revalidated)
+125 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-x64 set size:213028 disposed:false
+126 silly fetch manifest @esbuild/linux-s390x@0.28.2
+127 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-s390x cache-miss
+128 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2faix-ppc64 5784ms (cache revalidated)
+129 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2faix-ppc64 set size:73829 disposed:false
+130 silly fetch manifest @esbuild/openbsd-x64@0.28.2
+131 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 cache-miss
+132 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-ia32 5788ms (cache revalidated)
+133 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-ia32 set size:213212 disposed:false
+134 silly fetch manifest @esbuild/win32-arm64@0.28.2
+135 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-arm64 cache-miss
+136 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-x64 5887ms (cache revalidated)
+137 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-x64 set size:212375 disposed:false
+138 silly fetch manifest @esbuild/darwin-arm64@0.28.2
+139 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 cache-miss
+140 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-x64 6200ms (cache revalidated)
+141 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-x64 set size:212300 disposed:false
+142 silly fetch manifest @esbuild/netbsd-arm64@0.28.2
+143 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-arm64 cache-miss
+144 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-x64 6324ms (cache revalidated)
+145 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-x64 set size:210764 disposed:false
+146 silly fetch manifest @esbuild/android-arm64@0.28.2
+147 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm64 cache-miss
+148 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm 7828ms (cache revalidated)
+149 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm set size:239348 disposed:false
+150 silly fetch manifest @esbuild/freebsd-arm64@0.28.2
+151 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 cache-miss
+152 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 7906ms (cache revalidated)
+153 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 set size:210672 disposed:false
+154 silly fetch manifest @esbuild/linux-loong64@0.28.2
+155 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-loong64 cache-miss
+156 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm64 5539ms (cache revalidated)
+157 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm64 set size:214131 disposed:false
+158 silly fetch manifest @esbuild/linux-riscv64@0.28.2
+159 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-riscv64 cache-miss
+160 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ppc64 5629ms (cache revalidated)
+161 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ppc64 set size:216203 disposed:false
+162 silly fetch manifest @esbuild/openbsd-arm64@0.28.2
+163 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-arm64 cache-miss
+164 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 5721ms (cache revalidated)
+165 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 set size:213923 disposed:false
+166 silly fetch manifest @esbuild/linux-mips64el@0.28.2
+167 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-mips64el cache-miss
+168 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-arm64 5847ms (cache revalidated)
+169 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-arm64 set size:214363 disposed:false
+170 silly fetch manifest @esbuild/openharmony-arm64@0.28.2
+171 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenharmony-arm64 cache-miss
+172 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fnetbsd-arm64 5588ms (cache revalidated)
+173 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-arm64 set size:48058 disposed:false
+174 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-s390x 6569ms (cache revalidated)
+175 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-s390x set size:215668 disposed:false
+176 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 7454ms (cache revalidated)
+177 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 set size:213934 disposed:false
+178 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 7397ms (cache revalidated)
+179 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 set size:214829 disposed:false
+180 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-loong64 5671ms (cache revalidated)
+181 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-loong64 set size:270665 disposed:false
+182 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm64 7466ms (cache revalidated)
+183 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm64 set size:217708 disposed:false
+184 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 5907ms (cache revalidated)
+185 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 set size:215741 disposed:false
+186 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-riscv64 3709ms (cache revalidated)
+187 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-riscv64 set size:215870 disposed:false
+188 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-mips64el 4307ms (cache revalidated)
+189 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-mips64el set size:217991 disposed:false
+190 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenharmony-arm64 4606ms (cache revalidated)
+191 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenharmony-arm64 set size:35732 disposed:false
+192 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenbsd-arm64 4919ms (cache revalidated)
+193 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-arm64 set size:53928 disposed:false
+194 silly placeDep ROOT @esbuild/aix-ppc64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+195 silly placeDep ROOT @esbuild/android-arm@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+196 silly placeDep ROOT @esbuild/android-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+197 silly placeDep ROOT @esbuild/android-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+198 silly placeDep ROOT @esbuild/darwin-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+199 silly placeDep ROOT @esbuild/darwin-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+200 silly placeDep ROOT @esbuild/freebsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+201 silly placeDep ROOT @esbuild/freebsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+202 silly placeDep ROOT @esbuild/linux-arm@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+203 silly placeDep ROOT @esbuild/linux-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+204 silly placeDep ROOT @esbuild/linux-ia32@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+205 silly placeDep ROOT @esbuild/linux-loong64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+206 silly placeDep ROOT @esbuild/linux-mips64el@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+207 silly placeDep ROOT @esbuild/linux-ppc64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+208 silly placeDep ROOT @esbuild/linux-riscv64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+209 silly placeDep ROOT @esbuild/linux-s390x@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+210 silly placeDep ROOT @esbuild/linux-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+211 silly placeDep ROOT @esbuild/netbsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+212 silly placeDep ROOT @esbuild/netbsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+213 silly placeDep ROOT @esbuild/openbsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+214 silly placeDep ROOT @esbuild/openbsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+215 silly placeDep ROOT @esbuild/openharmony-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+216 silly placeDep ROOT @esbuild/sunos-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+217 silly placeDep ROOT @esbuild/win32-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+218 silly placeDep ROOT @esbuild/win32-ia32@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+219 silly placeDep ROOT @esbuild/win32-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+220 silly placeDep node_modules/vite esbuild@0.21.5 OK for: vite@5.4.21 want: ^0.21.3
+221 silly placeDep ROOT postcss@8.5.34 OK for: vite@5.4.21 want: ^8.4.43
+222 silly placeDep ROOT rollup@4.70.0 OK for: vite@5.4.21 want: ^4.20.0
+223 silly fetch manifest @esbuild/aix-ppc64@0.21.5
+224 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2faix-ppc64 cache-hit
+225 silly fetch manifest @esbuild/android-arm@0.21.5
+226 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm cache-hit
+227 silly fetch manifest @esbuild/android-arm64@0.21.5
+228 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm64 cache-hit
+229 silly fetch manifest @esbuild/android-x64@0.21.5
+230 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-x64 cache-hit
+231 silly fetch manifest @esbuild/darwin-arm64@0.21.5
+232 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 cache-hit
+233 silly fetch manifest @esbuild/darwin-x64@0.21.5
+234 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-x64 cache-hit
+235 silly fetch manifest @esbuild/freebsd-arm64@0.21.5
+236 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 cache-hit
+237 silly fetch manifest @esbuild/freebsd-x64@0.21.5
+238 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 cache-hit
+239 silly fetch manifest @esbuild/linux-arm@0.21.5
+240 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm cache-hit
+241 silly fetch manifest @esbuild/linux-arm64@0.21.5
+242 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm64 cache-hit
+243 silly fetch manifest @esbuild/linux-ia32@0.21.5
+244 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ia32 cache-hit
+245 silly fetch manifest @esbuild/linux-loong64@0.21.5
+246 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-loong64 cache-hit
+247 silly fetch manifest @esbuild/linux-mips64el@0.21.5
+248 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-mips64el cache-hit
+249 silly fetch manifest @esbuild/linux-ppc64@0.21.5
+250 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ppc64 cache-hit
+251 silly fetch manifest @esbuild/linux-riscv64@0.21.5
+252 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-riscv64 cache-hit
+253 silly fetch manifest @esbuild/linux-s390x@0.21.5
+254 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-s390x cache-hit
+255 silly fetch manifest @esbuild/linux-x64@0.21.5
+256 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-x64 cache-hit
+257 silly fetch manifest @esbuild/netbsd-x64@0.21.5
+258 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 cache-hit
+259 silly fetch manifest @esbuild/openbsd-x64@0.21.5
+260 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 cache-hit
+261 silly fetch manifest @esbuild/sunos-x64@0.21.5
+262 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fsunos-x64 cache-hit
+263 silly fetch manifest @esbuild/win32-arm64@0.21.5
+264 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-arm64 cache-hit
+265 silly fetch manifest @esbuild/win32-ia32@0.21.5
+266 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-ia32 cache-hit
+267 silly fetch manifest @esbuild/win32-x64@0.21.5
+268 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-x64 cache-hit
+269 silly fetch manifest nanoid@^3.3.20
+270 silly packumentCache full:https://registry.npmmirror.com/nanoid cache-miss
+271 silly fetch manifest picocolors@^1.1.1
+272 silly packumentCache full:https://registry.npmmirror.com/picocolors cache-miss
+273 silly fetch manifest source-map-js@^1.2.4
+274 silly packumentCache full:https://registry.npmmirror.com/source-map-js cache-miss
+275 silly fetch manifest @types/estree@^1.0.11
+276 silly packumentCache full:https://registry.npmmirror.com/@types%2festree cache-miss
+277 silly fetch manifest @rollup/rollup-darwin-x64@4.70.0
+278 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-x64 cache-miss
+279 silly fetch manifest @rollup/rollup-android-x64@4.70.0
+280 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-x64 cache-miss
+281 silly fetch manifest @rollup/rollup-freebsd-x64@4.70.0
+282 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-x64 cache-miss
+283 silly fetch manifest @rollup/rollup-openbsd-x64@4.70.0
+284 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-openbsd-x64 cache-miss
+285 silly fetch manifest @rollup/rollup-darwin-arm64@4.70.0
+286 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-arm64 cache-miss
+287 silly fetch manifest @rollup/rollup-android-arm64@4.70.0
+288 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm64 cache-miss
+289 silly fetch manifest @rollup/rollup-freebsd-arm64@4.70.0
+290 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-arm64 cache-miss
+291 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-android-x64 3108ms (cache miss)
+292 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-x64 set size:11025 disposed:false
+293 silly fetch manifest @rollup/rollup-linux-x64-gnu@4.70.0
+294 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-gnu cache-miss
+295 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-openbsd-x64 3328ms (cache miss)
+296 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-openbsd-x64 set size:29251 disposed:false
+297 silly fetch manifest @rollup/rollup-win32-x64-gnu@4.70.0
+298 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-gnu cache-miss
+299 http fetch GET 200 https://registry.npmmirror.com/@types%2festree 3443ms (cache miss)
+300 silly packumentCache full:https://registry.npmmirror.com/@types%2festree set size:17477 disposed:false
+301 silly fetch manifest @rollup/rollup-linux-x64-musl@4.70.0
+302 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-musl cache-miss
+303 http fetch GET 200 https://registry.npmmirror.com/picocolors 3447ms (cache miss)
+304 silly packumentCache full:https://registry.npmmirror.com/picocolors set size:4040 disposed:false
+305 silly fetch manifest @rollup/rollup-win32-x64-msvc@4.70.0
+306 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-msvc cache-miss
+307 http fetch GET 200 https://registry.npmmirror.com/source-map-js 3597ms (cache miss)
+308 silly packumentCache full:https://registry.npmmirror.com/source-map-js set size:17696 disposed:false
+309 silly fetch manifest @rollup/rollup-linux-arm64-gnu@4.70.0
+310 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-gnu cache-miss
+311 http fetch GET 200 https://registry.npmmirror.com/nanoid 3882ms (cache revalidated)
+312 silly packumentCache full:https://registry.npmmirror.com/nanoid set size:293241 disposed:false
+313 silly fetch manifest @rollup/rollup-linux-ppc64-gnu@4.70.0
+314 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-gnu cache-miss
+315 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-freebsd-x64 4086ms (cache miss)
+316 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-x64 set size:60885 disposed:false
+317 silly fetch manifest @rollup/rollup-linux-s390x-gnu@4.70.0
+318 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu cache-miss
+319 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-freebsd-arm64 4400ms (cache miss)
+320 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-freebsd-arm64 set size:61981 disposed:false
+321 silly fetch manifest @rollup/rollup-win32-ia32-msvc@4.70.0
+322 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-ia32-msvc cache-miss
+323 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-android-arm64 4676ms (cache miss)
+324 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm64 set size:93874 disposed:false
+325 silly fetch manifest @rollup/rollup-android-arm-eabi@4.70.0
+326 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm-eabi cache-miss
+327 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-darwin-arm64 4680ms (cache miss)
+328 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-arm64 set size:92828 disposed:false
+329 silly fetch manifest @rollup/rollup-linux-arm64-musl@4.70.0
+330 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-musl cache-miss
+331 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-darwin-x64 4683ms (cache miss)
+332 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-darwin-x64 set size:92365 disposed:false
+333 silly fetch manifest @rollup/rollup-linux-ppc64-musl@4.70.0
+334 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-musl cache-miss
+335 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-x64-gnu 1855ms (cache miss)
+336 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-gnu set size:35027 disposed:false
+337 silly fetch manifest @rollup/rollup-win32-arm64-msvc@4.70.0
+338 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc cache-miss
+339 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-gnu 1304ms (cache miss)
+340 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-gnu set size:41132 disposed:false
+341 silly fetch manifest @rollup/rollup-linux-loong64-gnu@4.70.0
+342 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-gnu cache-miss
+343 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-x64-gnu 2333ms (cache miss)
+344 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-gnu set size:92000 disposed:false
+345 silly fetch manifest @rollup/rollup-linux-riscv64-gnu@4.70.0
+346 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-gnu cache-miss
+347 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-x64-msvc 2079ms (cache miss)
+348 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-x64-msvc set size:91940 disposed:false
+349 silly fetch manifest @rollup/rollup-openharmony-arm64@4.70.0
+350 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-openharmony-arm64 cache-miss
+351 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-gnu 2039ms (cache miss)
+352 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-gnu set size:93035 disposed:false
+353 silly fetch manifest @rollup/rollup-linux-loong64-musl@4.70.0
+354 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-musl cache-miss
+355 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-x64-musl 2195ms (cache miss)
+356 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-x64-musl set size:91835 disposed:false
+357 silly fetch manifest @rollup/rollup-linux-riscv64-musl@4.70.0
+358 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-musl cache-miss
+359 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu 1553ms (cache miss)
+360 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu set size:73681 disposed:false
+361 silly fetch manifest @rollup/rollup-linux-arm-gnueabihf@4.70.0
+362 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-gnueabihf cache-miss
+363 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-musl 1497ms (cache miss)
+364 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-musl set size:29857 disposed:false
+365 silly fetch manifest @rollup/rollup-linux-arm-musleabihf@4.70.0
+366 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-musleabihf cache-miss
+367 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-ia32-msvc 1781ms (cache miss)
+368 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-ia32-msvc set size:93994 disposed:false
+369 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-musl 1848ms (cache miss)
+370 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-musl set size:84207 disposed:false
+371 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-gnu 1350ms (cache miss)
+372 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-gnu set size:36378 disposed:false
+373 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-android-arm-eabi 2186ms (cache miss)
+374 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-android-arm-eabi set size:93036 disposed:false
+375 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-openharmony-arm64 1337ms (cache miss)
+376 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-openharmony-arm64 set size:36575 disposed:false
+377 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-musl 1243ms (cache miss)
+378 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-musl set size:30101 disposed:false
+379 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc 1730ms (cache miss)
+380 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc set size:93646 disposed:false
+381 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-gnu 1585ms (cache miss)
+382 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-gnu set size:77949 disposed:false
+383 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-musl 1410ms (cache miss)
+384 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-musl set size:46446 disposed:false
+385 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm-gnueabihf 1527ms (cache miss)
+386 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-gnueabihf set size:93186 disposed:false
+387 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm-musleabihf 1141ms (cache miss)
+388 silly packumentCache full:https://registry.npmmirror.com/@rollup%2frollup-linux-arm-musleabihf set size:72511 disposed:false
+389 silly placeDep ROOT nanoid@3.3.20 OK for: postcss@8.5.34 want: ^3.3.20
+390 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.34 want: ^1.1.1
+391 silly placeDep ROOT source-map-js@1.3.0 OK for: postcss@8.5.34 want: ^1.2.4
+392 silly placeDep ROOT @rollup/rollup-android-arm-eabi@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+393 silly placeDep ROOT @rollup/rollup-android-arm64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+394 silly placeDep ROOT @rollup/rollup-android-x64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+395 silly placeDep ROOT @rollup/rollup-darwin-arm64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+396 silly placeDep ROOT @rollup/rollup-darwin-x64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+397 silly placeDep ROOT @rollup/rollup-freebsd-arm64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+398 silly placeDep ROOT @rollup/rollup-freebsd-x64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+399 silly placeDep ROOT @rollup/rollup-linux-arm-gnueabihf@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+400 silly placeDep ROOT @rollup/rollup-linux-arm-musleabihf@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+401 silly placeDep ROOT @rollup/rollup-linux-arm64-gnu@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+402 silly placeDep ROOT @rollup/rollup-linux-arm64-musl@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+403 silly placeDep ROOT @rollup/rollup-linux-loong64-gnu@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+404 silly placeDep ROOT @rollup/rollup-linux-loong64-musl@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+405 silly placeDep ROOT @rollup/rollup-linux-ppc64-gnu@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+406 silly placeDep ROOT @rollup/rollup-linux-ppc64-musl@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+407 silly placeDep ROOT @rollup/rollup-linux-riscv64-gnu@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+408 silly placeDep ROOT @rollup/rollup-linux-riscv64-musl@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+409 silly placeDep ROOT @rollup/rollup-linux-s390x-gnu@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+410 silly placeDep ROOT @rollup/rollup-linux-x64-gnu@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+411 silly placeDep ROOT @rollup/rollup-linux-x64-musl@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+412 silly placeDep ROOT @rollup/rollup-openbsd-x64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+413 silly placeDep ROOT @rollup/rollup-openharmony-arm64@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+414 silly placeDep ROOT @rollup/rollup-win32-arm64-msvc@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+415 silly placeDep ROOT @rollup/rollup-win32-ia32-msvc@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+416 silly placeDep ROOT @rollup/rollup-win32-x64-gnu@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+417 silly placeDep ROOT @rollup/rollup-win32-x64-msvc@4.70.0 OK for: rollup@4.70.0 want: 4.70.0
+418 silly placeDep ROOT @types/estree@1.0.11 OK for: rollup@4.70.0 want: ^1.0.11
+419 silly placeDep node_modules/vite @esbuild/aix-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+420 silly placeDep node_modules/vite @esbuild/android-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+421 silly placeDep node_modules/vite @esbuild/android-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+422 silly placeDep node_modules/vite @esbuild/android-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+423 silly placeDep node_modules/vite @esbuild/darwin-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+424 silly placeDep node_modules/vite @esbuild/darwin-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+425 silly placeDep node_modules/vite @esbuild/freebsd-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+426 silly placeDep node_modules/vite @esbuild/freebsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+427 silly placeDep node_modules/vite @esbuild/linux-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+428 silly placeDep node_modules/vite @esbuild/linux-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+429 silly placeDep node_modules/vite @esbuild/linux-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+430 silly placeDep node_modules/vite @esbuild/linux-loong64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+431 silly placeDep node_modules/vite @esbuild/linux-mips64el@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+432 silly placeDep node_modules/vite @esbuild/linux-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+433 silly placeDep node_modules/vite @esbuild/linux-riscv64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+434 silly placeDep node_modules/vite @esbuild/linux-s390x@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+435 silly placeDep node_modules/vite @esbuild/linux-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+436 silly placeDep node_modules/vite @esbuild/netbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+437 silly placeDep node_modules/vite @esbuild/openbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+438 silly placeDep node_modules/vite @esbuild/sunos-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+439 silly placeDep node_modules/vite @esbuild/win32-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+440 silly placeDep node_modules/vite @esbuild/win32-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+441 silly placeDep node_modules/vite @esbuild/win32-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+442 silly reify moves {}
+443 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-win32-ia32-msvc
+444 silly reify mark deleted [
+444 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+444 silly reify ]
+445 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-win32-arm64-msvc
+446 silly reify mark deleted [
+446 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+446 silly reify ]
+447 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-openharmony-arm64
+448 silly reify mark deleted [
+448 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-openharmony-arm64'
+448 silly reify ]
+449 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-openbsd-x64
+450 silly reify mark deleted [
+450 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-openbsd-x64'
+450 silly reify ]
+451 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-x64-musl
+452 silly reify mark deleted [
+452 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-x64-musl'
+452 silly reify ]
+453 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-x64-gnu
+454 silly reify mark deleted [
+454 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+454 silly reify ]
+455 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-s390x-gnu
+456 silly reify mark deleted [
+456 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+456 silly reify ]
+457 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-riscv64-musl
+458 silly reify mark deleted [
+458 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+458 silly reify ]
+459 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-riscv64-gnu
+460 silly reify mark deleted [
+460 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+460 silly reify ]
+461 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-ppc64-musl
+462 silly reify mark deleted [
+462 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+462 silly reify ]
+463 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-ppc64-gnu
+464 silly reify mark deleted [
+464 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+464 silly reify ]
+465 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-loong64-musl
+466 silly reify mark deleted [
+466 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+466 silly reify ]
+467 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-loong64-gnu
+468 silly reify mark deleted [
+468 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+468 silly reify ]
+469 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm64-musl
+470 silly reify mark deleted [
+470 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+470 silly reify ]
+471 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm64-gnu
+472 silly reify mark deleted [
+472 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+472 silly reify ]
+473 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm-musleabihf
+474 silly reify mark deleted [
+474 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+474 silly reify ]
+475 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm-gnueabihf
+476 silly reify mark deleted [
+476 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+476 silly reify ]
+477 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-freebsd-x64
+478 silly reify mark deleted [
+478 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-freebsd-x64'
+478 silly reify ]
+479 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-freebsd-arm64
+480 silly reify mark deleted [
+480 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-freebsd-arm64'
+480 silly reify ]
+481 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-darwin-x64
+482 silly reify mark deleted [
+482 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-darwin-x64'
+482 silly reify ]
+483 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-darwin-arm64
+484 silly reify mark deleted [
+484 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-darwin-arm64'
+484 silly reify ]
+485 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-x64
+486 silly reify mark deleted [
+486 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-x64'
+486 silly reify ]
+487 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-arm64
+488 silly reify mark deleted [
+488 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-arm64'
+488 silly reify ]
+489 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-arm-eabi
+490 silly reify mark deleted [
+490 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-arm-eabi'
+490 silly reify ]
+491 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\win32-ia32
+492 silly reify mark deleted [
+492 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\win32-ia32'
+492 silly reify ]
+493 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\win32-arm64
+494 silly reify mark deleted [
+494 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\win32-arm64'
+494 silly reify ]
+495 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\sunos-x64
+496 silly reify mark deleted [
+496 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\sunos-x64'
+496 silly reify ]
+497 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openharmony-arm64
+498 silly reify mark deleted [
+498 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openharmony-arm64'
+498 silly reify ]
+499 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openbsd-x64
+500 silly reify mark deleted [
+500 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openbsd-x64'
+500 silly reify ]
+501 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openbsd-arm64
+502 silly reify mark deleted [
+502 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openbsd-arm64'
+502 silly reify ]
+503 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\netbsd-x64
+504 silly reify mark deleted [
+504 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\netbsd-x64'
+504 silly reify ]
+505 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\netbsd-arm64
+506 silly reify mark deleted [
+506 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\netbsd-arm64'
+506 silly reify ]
+507 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-x64
+508 silly reify mark deleted [
+508 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-x64'
+508 silly reify ]
+509 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-s390x
+510 silly reify mark deleted [
+510 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-s390x'
+510 silly reify ]
+511 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-riscv64
+512 silly reify mark deleted [
+512 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-riscv64'
+512 silly reify ]
+513 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-ppc64
+514 silly reify mark deleted [
+514 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-ppc64'
+514 silly reify ]
+515 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-mips64el
+516 silly reify mark deleted [
+516 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-mips64el'
+516 silly reify ]
+517 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-loong64
+518 silly reify mark deleted [
+518 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-loong64'
+518 silly reify ]
+519 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-ia32
+520 silly reify mark deleted [
+520 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-ia32'
+520 silly reify ]
+521 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-arm64
+522 silly reify mark deleted [
+522 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-arm64'
+522 silly reify ]
+523 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-arm
+524 silly reify mark deleted [
+524 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-arm'
+524 silly reify ]
+525 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\freebsd-x64
+526 silly reify mark deleted [
+526 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\freebsd-x64'
+526 silly reify ]
+527 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\freebsd-arm64
+528 silly reify mark deleted [
+528 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\freebsd-arm64'
+528 silly reify ]
+529 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\darwin-x64
+530 silly reify mark deleted [
+530 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\darwin-x64'
+530 silly reify ]
+531 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\darwin-arm64
+532 silly reify mark deleted [
+532 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\darwin-arm64'
+532 silly reify ]
+533 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-x64
+534 silly reify mark deleted [
+534 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-x64'
+534 silly reify ]
+535 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-arm64
+536 silly reify mark deleted [
+536 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-arm64'
+536 silly reify ]
+537 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-arm
+538 silly reify mark deleted [
+538 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-arm'
+538 silly reify ]
+539 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\aix-ppc64
+540 silly reify mark deleted [
+540 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\aix-ppc64'
+540 silly reify ]
+541 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\fsevents
+542 silly reify mark deleted [
+542 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\fsevents'
+542 silly reify ]
+543 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\win32-ia32
+544 silly reify mark deleted [
+544 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\win32-ia32'
+544 silly reify ]
+545 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\win32-arm64
+546 silly reify mark deleted [
+546 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\win32-arm64'
+546 silly reify ]
+547 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\sunos-x64
+548 silly reify mark deleted [
+548 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\sunos-x64'
+548 silly reify ]
+549 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\openbsd-x64
+550 silly reify mark deleted [
+550 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\openbsd-x64'
+550 silly reify ]
+551 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\netbsd-x64
+552 silly reify mark deleted [
+552 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\netbsd-x64'
+552 silly reify ]
+553 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-x64
+554 silly reify mark deleted [
+554 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-x64'
+554 silly reify ]
+555 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-s390x
+556 silly reify mark deleted [
+556 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-s390x'
+556 silly reify ]
+557 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-riscv64
+558 silly reify mark deleted [
+558 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-riscv64'
+558 silly reify ]
+559 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-ppc64
+560 silly reify mark deleted [
+560 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-ppc64'
+560 silly reify ]
+561 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-mips64el
+562 silly reify mark deleted [
+562 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-mips64el'
+562 silly reify ]
+563 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-loong64
+564 silly reify mark deleted [
+564 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-loong64'
+564 silly reify ]
+565 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-ia32
+566 silly reify mark deleted [
+566 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-ia32'
+566 silly reify ]
+567 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-arm64
+568 silly reify mark deleted [
+568 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm64'
+568 silly reify ]
+569 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-arm
+570 silly reify mark deleted [
+570 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm'
+570 silly reify ]
+571 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\freebsd-x64
+572 silly reify mark deleted [
+572 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-x64'
+572 silly reify ]
+573 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\freebsd-arm64
+574 silly reify mark deleted [
+574 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-arm64'
+574 silly reify ]
+575 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\darwin-x64
+576 silly reify mark deleted [
+576 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\darwin-x64'
+576 silly reify ]
+577 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\darwin-arm64
+578 silly reify mark deleted [
+578 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\darwin-arm64'
+578 silly reify ]
+579 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-x64
+580 silly reify mark deleted [
+580 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-x64'
+580 silly reify ]
+581 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-arm64
+582 silly reify mark deleted [
+582 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-arm64'
+582 silly reify ]
+583 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-arm
+584 silly reify mark deleted [
+584 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-arm'
+584 silly reify ]
+585 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\aix-ppc64
+586 silly reify mark deleted [
+586 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\aix-ppc64'
+586 silly reify ]
+587 http cache @rollup/rollup-win32-x64-msvc@https://registry.npmmirror.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.70.0.tgz 0ms (cache hit)
+588 http cache @types/estree@https://registry.npmmirror.com/@types/estree/-/estree-1.0.11.tgz 0ms (cache hit)
+589 http cache nanoid@https://registry.npmmirror.com/nanoid/-/nanoid-3.3.20.tgz 0ms (cache hit)
+590 http cache source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.3.0.tgz 0ms (cache hit)
+591 http cache @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz 0ms (cache hit)
+592 http cache @rollup/rollup-win32-x64-gnu@https://registry.npmmirror.com/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.70.0.tgz 0ms (cache hit)
+593 http cache picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+594 http cache postcss@https://registry.npmmirror.com/postcss/-/postcss-8.5.34.tgz 0ms (cache hit)
+595 http cache rollup@https://registry.npmmirror.com/rollup/-/rollup-4.70.0.tgz 0ms (cache hit)
+596 http cache @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz 0ms (cache hit)
+597 http cache esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.28.2.tgz 0ms (cache hit)
+598 http cache esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.21.5.tgz 0ms (cache hit)
+599 http cache typescript@https://registry.npmmirror.com/typescript/-/typescript-5.9.3.tgz 0ms (cache hit)
+600 http cache vite@https://registry.npmmirror.com/vite/-/vite-5.4.21.tgz 0ms (cache hit)
+601 http cache tsx@https://registry.npmmirror.com/tsx/-/tsx-4.23.15.tgz 0ms (cache hit)
+602 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://registry.npmmirror.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.70.0.tgz. Extracting by manifest.
+603 silly tarball no local data for @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz. Extracting by manifest.
+604 silly tarball no local data for @types/estree@https://registry.npmmirror.com/@types/estree/-/estree-1.0.11.tgz. Extracting by manifest.
+605 silly tarball no local data for postcss@https://registry.npmmirror.com/postcss/-/postcss-8.5.34.tgz. Extracting by manifest.
+606 silly tarball no local data for rollup@https://registry.npmmirror.com/rollup/-/rollup-4.70.0.tgz. Extracting by manifest.
+607 silly tarball no local data for @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz. Extracting by manifest.
+608 silly tarball no local data for source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.3.0.tgz. Extracting by manifest.
+609 silly tarball no local data for picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+610 silly tarball no local data for typescript@https://registry.npmmirror.com/typescript/-/typescript-5.9.3.tgz. Extracting by manifest.
+611 silly tarball no local data for vite@https://registry.npmmirror.com/vite/-/vite-5.4.21.tgz. Extracting by manifest.
+612 silly tarball no local data for @rollup/rollup-win32-x64-gnu@https://registry.npmmirror.com/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.70.0.tgz. Extracting by manifest.
+613 silly tarball no local data for esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.21.5.tgz. Extracting by manifest.
+614 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/estree/1.0.11/estree-1.0.11.tgz 3775ms (cache miss)
+615 http fetch GET 200 https://cdn.npmmirror.com/packages/picocolors/1.1.1/picocolors-1.1.1.tgz 4572ms (cache miss)
+616 http fetch GET 200 https://cdn.npmmirror.com/packages/esbuild/0.21.5/esbuild-0.21.5.tgz 7198ms (cache miss)
+617 http fetch GET 200 https://cdn.npmmirror.com/packages/source-map-js/1.3.0/source-map-js-1.3.0.tgz 11141ms (cache miss)
+618 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rollup/rollup-win32-x64-gnu/4.70.0/rollup-win32-x64-gnu-4.70.0.tgz 11592ms (cache miss)
+619 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rollup/rollup-win32-x64-msvc/4.70.0/rollup-win32-x64-msvc-4.70.0.tgz 12368ms (cache miss)
+620 http fetch GET 200 https://cdn.npmmirror.com/packages/%40esbuild/win32-x64/0.21.5/win32-x64-0.21.5.tgz 16574ms (cache miss)
+621 http fetch GET 200 https://cdn.npmmirror.com/packages/%40esbuild/win32-x64/0.28.2/win32-x64-0.28.2.tgz 16951ms (cache miss)
+622 http fetch GET 200 https://cdn.npmmirror.com/packages/postcss/8.5.34/postcss-8.5.34.tgz 19232ms (cache miss)
+623 http fetch GET 200 https://cdn.npmmirror.com/packages/rollup/4.70.0/rollup-4.70.0.tgz 20029ms (cache miss)
+624 http fetch GET 200 https://cdn.npmmirror.com/packages/vite/5.4.21/vite-5.4.21.tgz 23963ms (cache miss)
+625 http fetch GET 200 https://cdn.npmmirror.com/packages/typescript/5.9.3/typescript-5.9.3.tgz 77307ms (cache miss)
+626 info run esbuild@0.28.2 postinstall node_modules/esbuild node install.js
+627 info run esbuild@0.21.5 postinstall node_modules/vite/node_modules/esbuild node install.js
+628 info run esbuild@0.28.2 postinstall { code: 0, signal: null }
+629 info run esbuild@0.21.5 postinstall { code: 0, signal: null }
+630 silly ADD node_modules/@types/estree
+631 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+632 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+633 silly ADD
+634 silly ADD
+635 silly ADD
+636 silly ADD
+637 silly ADD
+638 silly ADD
+639 silly ADD
+640 silly ADD
+641 silly ADD
+642 silly ADD
+643 silly ADD
+644 silly ADD
+645 silly ADD
+646 silly ADD
+647 silly ADD
+648 silly ADD
+649 silly ADD
+650 silly ADD
+651 silly ADD
+652 silly ADD
+653 silly ADD
+654 silly ADD
+655 silly ADD
+656 silly ADD
+657 silly ADD node_modules/source-map-js
+658 silly ADD node_modules/picocolors
+659 silly ADD node_modules/nanoid
+660 silly ADD node_modules/rollup
+661 silly ADD node_modules/postcss
+662 silly ADD node_modules/@esbuild/win32-x64
+663 silly ADD
+664 silly ADD
+665 silly ADD
+666 silly ADD
+667 silly ADD
+668 silly ADD
+669 silly ADD
+670 silly ADD
+671 silly ADD
+672 silly ADD
+673 silly ADD
+674 silly ADD
+675 silly ADD
+676 silly ADD
+677 silly ADD
+678 silly ADD
+679 silly ADD
+680 silly ADD
+681 silly ADD
+682 silly ADD
+683 silly ADD
+684 silly ADD
+685 silly ADD
+686 silly ADD
+687 silly ADD
+688 silly ADD
+689 silly ADD node_modules/esbuild
+690 silly ADD node_modules/vite
+691 silly ADD node_modules/vite/node_modules/@esbuild/win32-x64
+692 silly ADD
+693 silly ADD
+694 silly ADD
+695 silly ADD
+696 silly ADD
+697 silly ADD
+698 silly ADD
+699 silly ADD
+700 silly ADD
+701 silly ADD
+702 silly ADD
+703 silly ADD
+704 silly ADD
+705 silly ADD
+706 silly ADD
+707 silly ADD
+708 silly ADD
+709 silly ADD
+710 silly ADD
+711 silly ADD
+712 silly ADD
+713 silly ADD
+714 silly ADD node_modules/vite/node_modules/esbuild
+715 silly ADD node_modules/typescript
+716 silly ADD node_modules/tsx
+717 verbose cwd D:\work\biaozhu\userFeedBack\task-data\45006\workspace
+718 verbose os Windows_NT 10.0.26200
+719 verbose node v22.21.0
+720 verbose npm  v10.9.4
+721 verbose exit 0
+722 info ok

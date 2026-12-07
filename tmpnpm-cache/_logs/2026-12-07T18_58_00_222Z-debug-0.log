@@ -1,0 +1,999 @@
+0 verbose cli D:\install\work\nodejs\node.exe D:\install\work\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:D:\install\work\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install puppeteer-core@latest
+8 verbose argv "install" "--save-dev" "puppeteer-core@latest" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T18_58_00_222Z-
+10 verbose logfile D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T18_58_00_222Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly logfile done cleaning log files
+14 silly packumentCache corgi:https://registry.npmmirror.com/puppeteer-core cache-miss
+15 http fetch GET 200 https://registry.npmmirror.com/puppeteer-core 205ms (cache miss)
+16 silly packumentCache corgi:https://registry.npmmirror.com/puppeteer-core set size:144467 disposed:false
+17 silly idealTree buildDeps
+18 silly fetch manifest puppeteer-core@26.0.0
+19 silly packumentCache full:https://registry.npmmirror.com/puppeteer-core cache-miss
+20 http fetch GET 200 https://registry.npmmirror.com/puppeteer-core 41ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmmirror.com/puppeteer-core set size:1611659 disposed:false
+22 silly placeDep ROOT puppeteer-core@26.0.0 REPLACE for: fundus-mosaic-studio@1.0.0 want: 26.0.0
+23 silly fetch manifest chromium-bidi@157.0.8090-0
+24 silly packumentCache full:https://registry.npmmirror.com/chromium-bidi cache-miss
+25 silly fetch manifest devtools-protocol@0.0.1724436
+26 silly packumentCache full:https://registry.npmmirror.com/devtools-protocol cache-miss
+27 silly fetch manifest @puppeteer/browsers@3.3.1
+28 silly packumentCache full:https://registry.npmmirror.com/@puppeteer%2fbrowsers cache-miss
+29 silly fetch manifest webdriver-bidi-protocol@1.0.2
+30 silly packumentCache full:https://registry.npmmirror.com/webdriver-bidi-protocol cache-miss
+31 http fetch GET 200 https://registry.npmmirror.com/webdriver-bidi-protocol 31ms (cache miss)
+32 silly packumentCache full:https://registry.npmmirror.com/webdriver-bidi-protocol set size:18662 disposed:false
+33 http fetch GET 200 https://registry.npmmirror.com/@puppeteer%2fbrowsers 55ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmmirror.com/@puppeteer%2fbrowsers set size:319305 disposed:false
+35 http fetch GET 200 https://registry.npmmirror.com/chromium-bidi 62ms (cache revalidated)
+36 silly packumentCache full:https://registry.npmmirror.com/chromium-bidi set size:2090100 disposed:false
+37 http fetch GET 200 https://registry.npmmirror.com/devtools-protocol 83ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmmirror.com/devtools-protocol set size:2627143 disposed:false
+39 silly fetch manifest proxy-agent@>=8.0.1
+40 silly packumentCache full:https://registry.npmmirror.com/proxy-agent cache-miss
+41 http fetch GET 200 https://registry.npmmirror.com/proxy-agent 32ms (cache revalidated)
+42 silly packumentCache full:https://registry.npmmirror.com/proxy-agent set size:79080 disposed:false
+43 silly fetch manifest yauzl@^2.10.0 || ^3.4.0
+44 silly packumentCache full:https://registry.npmmirror.com/yauzl cache-miss
+45 http fetch GET 200 https://registry.npmmirror.com/yauzl 33ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmmirror.com/yauzl set size:114253 disposed:false
+47 silly placeDep ROOT @puppeteer/browsers@3.3.1 OK for: puppeteer-core@26.0.0 want: 3.3.1
+48 silly placeDep ROOT chromium-bidi@157.0.8090-0 OK for: puppeteer-core@26.0.0 want: 157.0.8090-0
+49 silly placeDep ROOT devtools-protocol@0.0.1724436 OK for: chromium-bidi@157.0.8090-0 want: *
+50 silly placeDep ROOT webdriver-bidi-protocol@1.0.2 OK for: puppeteer-core@26.0.0 want: 1.0.2
+51 silly fetch manifest yargs@^18.0.0
+52 silly packumentCache full:https://registry.npmmirror.com/yargs cache-miss
+53 silly fetch manifest modern-tar@^0.8.6
+54 silly packumentCache full:https://registry.npmmirror.com/modern-tar cache-miss
+55 silly fetch manifest zod@^4.6.5
+56 silly packumentCache full:https://registry.npmmirror.com/zod cache-miss
+57 silly fetch manifest mitt@^3.0.1
+58 silly packumentCache full:https://registry.npmmirror.com/mitt cache-miss
+59 http fetch GET 200 https://registry.npmmirror.com/modern-tar 30ms (cache miss)
+60 silly packumentCache full:https://registry.npmmirror.com/modern-tar set size:20852 disposed:false
+61 http fetch GET 200 https://registry.npmmirror.com/yargs 52ms (cache revalidated)
+62 silly packumentCache full:https://registry.npmmirror.com/yargs set size:682272 disposed:false
+63 http fetch GET 200 https://registry.npmmirror.com/zod 65ms (cache revalidated)
+64 silly packumentCache full:https://registry.npmmirror.com/zod set size:4087069 disposed:false
+65 http fetch GET 200 https://registry.npmmirror.com/mitt 96ms (cache revalidated)
+66 silly packumentCache full:https://registry.npmmirror.com/mitt set size:44498 disposed:false
+67 silly placeDep ROOT modern-tar@0.8.7 OK for: @puppeteer/browsers@3.3.1 want: ^0.8.6
+68 silly placeDep ROOT yargs@18.2.0 OK for: @puppeteer/browsers@3.3.1 want: ^18.0.0
+69 silly fetch manifest y18n@^5.0.5
+70 silly packumentCache full:https://registry.npmmirror.com/y18n cache-miss
+71 silly fetch manifest cliui@^9.0.1
+72 silly packumentCache full:https://registry.npmmirror.com/cliui cache-miss
+73 silly fetch manifest escalade@^3.1.1
+74 silly packumentCache full:https://registry.npmmirror.com/escalade cache-miss
+75 silly fetch manifest string-width@^8.2.1
+76 silly packumentCache full:https://registry.npmmirror.com/string-width cache-miss
+77 silly fetch manifest yargs-parser@^22.0.0
+78 silly packumentCache full:https://registry.npmmirror.com/yargs-parser cache-miss
+79 silly fetch manifest get-caller-file@^2.0.5
+80 silly packumentCache full:https://registry.npmmirror.com/get-caller-file cache-miss
+81 http fetch GET 200 https://registry.npmmirror.com/escalade 29ms (cache revalidated)
+82 silly packumentCache full:https://registry.npmmirror.com/escalade set size:26187 disposed:false
+83 http fetch GET 200 https://registry.npmmirror.com/y18n 35ms (cache revalidated)
+84 silly packumentCache full:https://registry.npmmirror.com/y18n set size:47170 disposed:false
+85 http fetch GET 200 https://registry.npmmirror.com/string-width 34ms (cache revalidated)
+86 silly packumentCache full:https://registry.npmmirror.com/string-width set size:69325 disposed:false
+87 http fetch GET 200 https://registry.npmmirror.com/get-caller-file 38ms (cache revalidated)
+88 silly packumentCache full:https://registry.npmmirror.com/get-caller-file set size:19572 disposed:false
+89 http fetch GET 200 https://registry.npmmirror.com/yargs-parser 56ms (cache revalidated)
+90 silly packumentCache full:https://registry.npmmirror.com/yargs-parser set size:193341 disposed:false
+91 http fetch GET 200 https://registry.npmmirror.com/cliui 63ms (cache revalidated)
+92 silly packumentCache full:https://registry.npmmirror.com/cliui set size:61361 disposed:false
+93 silly placeDep ROOT mitt@3.0.1 OK for: chromium-bidi@157.0.8090-0 want: ^3.0.1
+94 silly placeDep ROOT zod@4.6.7 OK for: chromium-bidi@157.0.8090-0 want: ^4.6.5
+95 silly placeDep ROOT cliui@9.0.1 OK for: yargs@18.2.0 want: ^9.0.1
+96 silly placeDep ROOT escalade@3.2.0 OK for: yargs@18.2.0 want: ^3.1.1
+97 silly placeDep ROOT get-caller-file@2.0.5 OK for: yargs@18.2.0 want: ^2.0.5
+98 silly placeDep ROOT string-width@8.3.0 OK for: yargs@18.2.0 want: ^8.2.1
+99 silly placeDep ROOT y18n@5.0.8 OK for: yargs@18.2.0 want: ^5.0.5
+100 silly placeDep ROOT yargs-parser@22.0.0 OK for: yargs@18.2.0 want: ^22.0.0
+101 silly fetch manifest string-width@^7.2.0
+102 silly packumentCache full:https://registry.npmmirror.com/string-width cache-hit
+103 silly fetch manifest strip-ansi@^7.1.0
+104 silly packumentCache full:https://registry.npmmirror.com/strip-ansi cache-miss
+105 silly fetch manifest wrap-ansi@^9.0.0
+106 silly packumentCache full:https://registry.npmmirror.com/wrap-ansi cache-miss
+107 silly fetch manifest strip-ansi@^7.1.2
+108 silly packumentCache full:https://registry.npmmirror.com/strip-ansi cache-miss
+109 silly fetch manifest get-east-asian-width@^1.5.0
+110 silly packumentCache full:https://registry.npmmirror.com/get-east-asian-width cache-miss
+111 http fetch GET 200 https://registry.npmmirror.com/get-east-asian-width 27ms (cache miss)
+112 silly packumentCache full:https://registry.npmmirror.com/get-east-asian-width set size:5427 disposed:false
+113 http fetch GET 200 https://registry.npmmirror.com/wrap-ansi 54ms (cache revalidated)
+114 silly packumentCache full:https://registry.npmmirror.com/wrap-ansi set size:51418 disposed:false
+115 http fetch GET 200 https://registry.npmmirror.com/strip-ansi 217ms (cache revalidated)
+116 silly packumentCache full:https://registry.npmmirror.com/strip-ansi set size:39163 disposed:false
+117 http fetch GET 200 https://registry.npmmirror.com/strip-ansi 218ms (cache revalidated)
+118 silly packumentCache full:https://registry.npmmirror.com/strip-ansi set size:39163 disposed:false
+119 silly packumentCache full:https://registry.npmmirror.com/strip-ansi dispose
+120 silly placeDep node_modules/cliui string-width@7.2.0 OK for: cliui@9.0.1 want: ^7.2.0
+121 silly placeDep ROOT strip-ansi@7.2.0 OK for: cliui@9.0.1 want: ^7.1.0
+122 silly placeDep ROOT wrap-ansi@9.0.2 OK for: cliui@9.0.1 want: ^9.0.0
+123 silly fetch manifest emoji-regex@^10.3.0
+124 silly packumentCache full:https://registry.npmmirror.com/emoji-regex cache-miss
+125 silly fetch manifest get-east-asian-width@^1.0.0
+126 silly packumentCache full:https://registry.npmmirror.com/get-east-asian-width cache-hit
+127 silly fetch manifest ansi-regex@^6.2.2
+128 silly packumentCache full:https://registry.npmmirror.com/ansi-regex cache-miss
+129 silly fetch manifest ansi-styles@^6.2.1
+130 silly packumentCache full:https://registry.npmmirror.com/ansi-styles cache-miss
+131 silly fetch manifest string-width@^7.0.0
+132 silly packumentCache full:https://registry.npmmirror.com/string-width cache-hit
+133 http fetch GET 200 https://registry.npmmirror.com/emoji-regex 27ms (cache revalidated)
+134 silly packumentCache full:https://registry.npmmirror.com/emoji-regex set size:81374 disposed:false
+135 http fetch GET 200 https://registry.npmmirror.com/ansi-regex 28ms (cache revalidated)
+136 silly packumentCache full:https://registry.npmmirror.com/ansi-regex set size:50794 disposed:false
+137 http fetch GET 200 https://registry.npmmirror.com/ansi-styles 31ms (cache revalidated)
+138 silly packumentCache full:https://registry.npmmirror.com/ansi-styles set size:62178 disposed:false
+139 silly placeDep ROOT get-east-asian-width@1.7.0 OK for: string-width@8.3.0 want: ^1.5.0
+140 silly placeDep ROOT ansi-regex@6.6.0 OK for: strip-ansi@7.2.0 want: ^6.2.2
+141 silly placeDep ROOT ansi-styles@6.2.3 OK for: wrap-ansi@9.0.2 want: ^6.2.1
+142 silly placeDep node_modules/wrap-ansi string-width@7.2.0 OK for: wrap-ansi@9.0.2 want: ^7.0.0
+143 silly placeDep ROOT emoji-regex@10.6.0 OK for: string-width@7.2.0 want: ^10.3.0
+144 silly reify mark retired [
+144 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@puppeteer\\browsers',
+144 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\browsers',
+144 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\browsers.cmd',
+144 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\browsers.ps1'
+144 silly reify ]
+145 silly reify mark retired [
+145 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@tootallnate\\quickjs-emscripten'
+145 silly reify ]
+146 silly reify mark retired [
+146 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@types\\yauzl'
+146 silly reify ]
+147 silly reify mark retired [
+147 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\agent-base'
+147 silly reify ]
+148 silly reify mark retired [
+148 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ansi-regex'
+148 silly reify ]
+149 silly reify mark retired [
+149 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ansi-styles'
+149 silly reify ]
+150 silly reify mark retired [
+150 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ast-types'
+150 silly reify ]
+151 silly reify mark retired [
+151 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\b4a'
+151 silly reify ]
+152 silly reify mark retired [
+152 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-buffer'
+152 silly reify ]
+153 silly reify mark retired [
+153 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-events'
+153 silly reify ]
+154 silly reify mark retired [
+154 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-fs'
+154 silly reify ]
+155 silly reify mark retired [
+155 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-path'
+155 silly reify ]
+156 silly reify mark retired [
+156 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-stream'
+156 silly reify ]
+157 silly reify mark retired [
+157 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-url'
+157 silly reify ]
+158 silly reify mark retired [
+158 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\base64-js'
+158 silly reify ]
+159 silly reify mark retired [
+159 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\basic-ftp'
+159 silly reify ]
+160 silly reify mark retired [
+160 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\buffer'
+160 silly reify ]
+161 silly reify mark retired [
+161 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\buffer-crc32'
+161 silly reify ]
+162 silly reify mark retired [
+162 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\chromium-bidi'
+162 silly reify ]
+163 silly reify mark retired [
+163 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\cliui'
+163 silly reify ]
+164 silly reify mark retired [
+164 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\color-convert'
+164 silly reify ]
+165 silly reify mark retired [
+165 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\color-name'
+165 silly reify ]
+166 silly reify mark retired [
+166 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\data-uri-to-buffer'
+166 silly reify ]
+167 silly reify mark retired [
+167 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\debug'
+167 silly reify ]
+168 silly reify mark retired [
+168 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\degenerator'
+168 silly reify ]
+169 silly reify mark retired [
+169 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\devtools-protocol'
+169 silly reify ]
+170 silly reify mark retired [
+170 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\emoji-regex'
+170 silly reify ]
+171 silly reify mark retired [
+171 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\end-of-stream'
+171 silly reify ]
+172 silly reify mark retired [
+172 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\escodegen',
+172 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\escodegen',
+172 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\escodegen.cmd',
+172 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\escodegen.ps1',
+172 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esgenerate',
+172 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esgenerate.cmd',
+172 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esgenerate.ps1'
+172 silly reify ]
+173 silly reify mark retired [
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\esprima',
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esparse',
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esparse.cmd',
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esparse.ps1',
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esvalidate',
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esvalidate.cmd',
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esvalidate.ps1'
+173 silly reify ]
+174 silly reify mark retired [
+174 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\estraverse'
+174 silly reify ]
+175 silly reify mark retired [
+175 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\esutils'
+175 silly reify ]
+176 silly reify mark retired [
+176 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\events-universal'
+176 silly reify ]
+177 silly reify mark retired [
+177 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\extract-zip',
+177 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\extract-zip',
+177 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\extract-zip.cmd',
+177 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\extract-zip.ps1'
+177 silly reify ]
+178 silly reify mark retired [
+178 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\fast-fifo'
+178 silly reify ]
+179 silly reify mark retired [
+179 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\fd-slicer'
+179 silly reify ]
+180 silly reify mark retired [
+180 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\get-stream'
+180 silly reify ]
+181 silly reify mark retired [
+181 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\get-uri'
+181 silly reify ]
+182 silly reify mark retired [
+182 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\http-proxy-agent'
+182 silly reify ]
+183 silly reify mark retired [
+183 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\https-proxy-agent'
+183 silly reify ]
+184 silly reify mark retired [
+184 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ieee754'
+184 silly reify ]
+185 silly reify mark retired [
+185 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ip-address'
+185 silly reify ]
+186 silly reify mark retired [
+186 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\is-fullwidth-code-point'
+186 silly reify ]
+187 silly reify mark retired [
+187 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\lru-cache'
+187 silly reify ]
+188 silly reify mark retired [
+188 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ms'
+188 silly reify ]
+189 silly reify mark retired [
+189 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\netmask'
+189 silly reify ]
+190 silly reify mark retired [
+190 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\once'
+190 silly reify ]
+191 silly reify mark retired [
+191 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pac-proxy-agent'
+191 silly reify ]
+192 silly reify mark retired [
+192 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pac-resolver'
+192 silly reify ]
+193 silly reify mark retired [
+193 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pend'
+193 silly reify ]
+194 silly reify mark retired [
+194 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\progress'
+194 silly reify ]
+195 silly reify mark retired [
+195 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\proxy-agent'
+195 silly reify ]
+196 silly reify mark retired [
+196 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\proxy-from-env'
+196 silly reify ]
+197 silly reify mark retired [
+197 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pump'
+197 silly reify ]
+198 silly reify mark retired [
+198 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\puppeteer-core'
+198 silly reify ]
+199 silly reify mark retired [
+199 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\require-directory'
+199 silly reify ]
+200 silly reify mark retired [
+200 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\semver',
+200 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\semver',
+200 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\semver.cmd',
+200 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\semver.ps1'
+200 silly reify ]
+201 silly reify mark retired [
+201 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\smart-buffer'
+201 silly reify ]
+202 silly reify mark retired [
+202 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\socks'
+202 silly reify ]
+203 silly reify mark retired [
+203 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\socks-proxy-agent'
+203 silly reify ]
+204 silly reify mark retired [
+204 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\source-map'
+204 silly reify ]
+205 silly reify mark retired [
+205 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\streamx'
+205 silly reify ]
+206 silly reify mark retired [
+206 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\string-width'
+206 silly reify ]
+207 silly reify mark retired [
+207 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\strip-ansi'
+207 silly reify ]
+208 silly reify mark retired [
+208 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\tar-fs'
+208 silly reify ]
+209 silly reify mark retired [
+209 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\tar-stream'
+209 silly reify ]
+210 silly reify mark retired [
+210 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\teex'
+210 silly reify ]
+211 silly reify mark retired [
+211 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\text-decoder'
+211 silly reify ]
+212 silly reify mark retired [
+212 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\through'
+212 silly reify ]
+213 silly reify mark retired [
+213 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\tslib'
+213 silly reify ]
+214 silly reify mark retired [
+214 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\unbzip2-stream'
+214 silly reify ]
+215 silly reify mark retired [
+215 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\wrap-ansi'
+215 silly reify ]
+216 silly reify mark retired [
+216 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\wrappy'
+216 silly reify ]
+217 silly reify mark retired [
+217 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\yargs'
+217 silly reify ]
+218 silly reify mark retired [
+218 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\yargs-parser'
+218 silly reify ]
+219 silly reify mark retired [
+219 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\yauzl'
+219 silly reify ]
+220 silly reify mark retired [
+220 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\zod'
+220 silly reify ]
+221 silly reify moves {
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@puppeteer\\browsers': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@puppeteer\\.browsers-SysWycG6',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\browsers': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.browsers-Yw6zLjKC',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\browsers.cmd': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.browsers.cmd-rrGq5TJE',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\browsers.ps1': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.browsers.ps1-AZwxbZjj',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@tootallnate\\quickjs-emscripten': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@tootallnate\\.quickjs-emscripten-ujPEtaS3',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@types\\yauzl': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@types\\.yauzl-G39GXNuS',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\agent-base': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.agent-base-LYALjzmi',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ansi-regex': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.ansi-regex-FV3Ws5mm',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ansi-styles': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.ansi-styles-FVT1gkhd',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ast-types': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.ast-types-4HEZE1FJ',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\b4a': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.b4a-dnLT6LGF',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-buffer': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bare-buffer-BQdJRODH',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-events': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bare-events-jG7KRj6A',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-fs': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bare-fs-7eMTNbcd',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-path': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bare-path-ReKibAid',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-stream': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bare-stream-wvNLekSD',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\bare-url': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bare-url-TOP0clyV',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\base64-js': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.base64-js-3T8GKXyW',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\basic-ftp': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.basic-ftp-5gVMthVq',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\buffer': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.buffer-jZKsqCnS',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\buffer-crc32': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.buffer-crc32-vSwacws9',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\chromium-bidi': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.chromium-bidi-CbRptLVm',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\cliui': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.cliui-hSdjivYx',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\color-convert': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.color-convert-IyWlWKys',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\color-name': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.color-name-nr3DsHlA',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\data-uri-to-buffer': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.data-uri-to-buffer-ztl2iT6W',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\debug': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.debug-uQWX55nO',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\degenerator': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.degenerator-0liquQxf',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\devtools-protocol': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.devtools-protocol-PtRTH9y5',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\emoji-regex': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.emoji-regex-pit3wxwZ',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\end-of-stream': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.end-of-stream-I81z2Pz8',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\escodegen': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.escodegen-cRPyalro',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\escodegen': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.escodegen-HfjuObTw',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\escodegen.cmd': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.escodegen.cmd-oH6KHYjn',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\escodegen.ps1': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.escodegen.ps1-KGYtPskt',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esgenerate': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esgenerate-GY6FwSXT',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esgenerate.cmd': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esgenerate.cmd-ppFJ27yE',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esgenerate.ps1': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esgenerate.ps1-8sOClBuh',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\esprima': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.esprima-r3OGoXfg',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esparse': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esparse-mqwgTuOq',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esparse.cmd': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esparse.cmd-b9kOG6mN',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esparse.ps1': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esparse.ps1-M1YEKP5k',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esvalidate': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esvalidate-oP8Iyr1P',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esvalidate.cmd': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esvalidate.cmd-i3Y1coP4',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\esvalidate.ps1': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.esvalidate.ps1-QbmSoNZI',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\estraverse': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.estraverse-b03qRbLj',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\esutils': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.esutils-aGxEc3i8',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\events-universal': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.events-universal-cAF46RMJ',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\extract-zip': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.extract-zip-L2uRJ05c',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\extract-zip': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.extract-zip-ja2AhAiE',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\extract-zip.cmd': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.extract-zip.cmd-qM9zWalE',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\extract-zip.ps1': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.extract-zip.ps1-a0Gn1XdM',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\fast-fifo': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.fast-fifo-1jddtzKA',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\fd-slicer': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.fd-slicer-yzyACdM3',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\get-stream': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.get-stream-7ii3epMu',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\get-uri': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.get-uri-FoFuoZMz',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\http-proxy-agent': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.http-proxy-agent-7YzIRNTh',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\https-proxy-agent': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.https-proxy-agent-qDTn4Jko',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ieee754': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.ieee754-JpiudqXL',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ip-address': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.ip-address-rnKXgRQb',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\is-fullwidth-code-point': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.is-fullwidth-code-point-BW5pto38',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\lru-cache': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.lru-cache-93EMvoHV',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\ms': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.ms-96d3yTvp',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\netmask': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.netmask-XCaAWvTu',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\once': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.once-ERnFofP9',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pac-proxy-agent': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.pac-proxy-agent-uB0GObk7',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pac-resolver': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.pac-resolver-LV4wiIZe',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pend': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.pend-8SPACgXm',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\progress': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.progress-TUJSlPGt',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\proxy-agent': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.proxy-agent-EbYVz7S2',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\proxy-from-env': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.proxy-from-env-HxiVqYei',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\pump': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.pump-0OHznW4H',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\puppeteer-core': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.puppeteer-core-bvKb1iUn',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\require-directory': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.require-directory-LYBWlNmp',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\semver': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.semver-6koLhRD4',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\semver': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.semver-VWHidFyR',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\semver.cmd': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.semver.cmd-QN6fwD2u',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\semver.ps1': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.bin\\.semver.ps1-RL982FED',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\smart-buffer': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.smart-buffer-LReWvT0B',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\socks': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.socks-filEZ4J2',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\socks-proxy-agent': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.socks-proxy-agent-vV2vDVFT',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\source-map': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.source-map-hRgT0LVf',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\streamx': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.streamx-udwYOks0',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\string-width': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.string-width-pH3bvS38',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\strip-ansi': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.strip-ansi-fpsWa7Gt',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\tar-fs': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.tar-fs-vPyEgu5j',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\tar-stream': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.tar-stream-70KLJTne',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\teex': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.teex-GfOoISA8',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\text-decoder': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.text-decoder-8efl0sbe',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\through': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.through-hdbe2dbV',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\tslib': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.tslib-FtRhAUMt',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\unbzip2-stream': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.unbzip2-stream-uW7OMrIC',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\wrap-ansi': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.wrap-ansi-ItppPdpa',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\wrappy': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.wrappy-d6WqA8oa',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\yargs': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.yargs-kV9Oa3vm',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\yargs-parser': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.yargs-parser-ugYE6PM5',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\yauzl': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.yauzl-nitfTFbM',
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\zod': 'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\.zod-tyvCiEcG'
+221 silly reify }
+222 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\fsevents
+223 silly reify mark deleted [
+223 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\fsevents'
+223 silly reify ]
+224 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-win32-ia32-msvc
+225 silly reify mark deleted [
+225 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+225 silly reify ]
+226 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-win32-arm64-msvc
+227 silly reify mark deleted [
+227 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+227 silly reify ]
+228 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-openharmony-arm64
+229 silly reify mark deleted [
+229 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-openharmony-arm64'
+229 silly reify ]
+230 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-openbsd-x64
+231 silly reify mark deleted [
+231 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-openbsd-x64'
+231 silly reify ]
+232 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-x64-musl
+233 silly reify mark deleted [
+233 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-x64-musl'
+233 silly reify ]
+234 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-x64-gnu
+235 silly reify mark deleted [
+235 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+235 silly reify ]
+236 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-s390x-gnu
+237 silly reify mark deleted [
+237 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+237 silly reify ]
+238 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-riscv64-musl
+239 silly reify mark deleted [
+239 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+239 silly reify ]
+240 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-riscv64-gnu
+241 silly reify mark deleted [
+241 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+241 silly reify ]
+242 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-ppc64-musl
+243 silly reify mark deleted [
+243 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+243 silly reify ]
+244 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-ppc64-gnu
+245 silly reify mark deleted [
+245 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+245 silly reify ]
+246 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-loong64-musl
+247 silly reify mark deleted [
+247 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+247 silly reify ]
+248 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-loong64-gnu
+249 silly reify mark deleted [
+249 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+249 silly reify ]
+250 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm64-musl
+251 silly reify mark deleted [
+251 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+251 silly reify ]
+252 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm64-gnu
+253 silly reify mark deleted [
+253 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+253 silly reify ]
+254 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm-musleabihf
+255 silly reify mark deleted [
+255 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+255 silly reify ]
+256 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm-gnueabihf
+257 silly reify mark deleted [
+257 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+257 silly reify ]
+258 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-freebsd-x64
+259 silly reify mark deleted [
+259 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-freebsd-x64'
+259 silly reify ]
+260 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-freebsd-arm64
+261 silly reify mark deleted [
+261 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-freebsd-arm64'
+261 silly reify ]
+262 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-darwin-x64
+263 silly reify mark deleted [
+263 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-darwin-x64'
+263 silly reify ]
+264 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-darwin-arm64
+265 silly reify mark deleted [
+265 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-darwin-arm64'
+265 silly reify ]
+266 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-x64
+267 silly reify mark deleted [
+267 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-x64'
+267 silly reify ]
+268 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-arm64
+269 silly reify mark deleted [
+269 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-arm64'
+269 silly reify ]
+270 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-arm-eabi
+271 silly reify mark deleted [
+271 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-arm-eabi'
+271 silly reify ]
+272 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\win32-ia32
+273 silly reify mark deleted [
+273 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\win32-ia32'
+273 silly reify ]
+274 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\win32-arm64
+275 silly reify mark deleted [
+275 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\win32-arm64'
+275 silly reify ]
+276 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\sunos-x64
+277 silly reify mark deleted [
+277 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\sunos-x64'
+277 silly reify ]
+278 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openharmony-arm64
+279 silly reify mark deleted [
+279 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openharmony-arm64'
+279 silly reify ]
+280 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openbsd-x64
+281 silly reify mark deleted [
+281 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openbsd-x64'
+281 silly reify ]
+282 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openbsd-arm64
+283 silly reify mark deleted [
+283 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openbsd-arm64'
+283 silly reify ]
+284 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\netbsd-x64
+285 silly reify mark deleted [
+285 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\netbsd-x64'
+285 silly reify ]
+286 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\netbsd-arm64
+287 silly reify mark deleted [
+287 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\netbsd-arm64'
+287 silly reify ]
+288 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-x64
+289 silly reify mark deleted [
+289 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-x64'
+289 silly reify ]
+290 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-s390x
+291 silly reify mark deleted [
+291 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-s390x'
+291 silly reify ]
+292 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-riscv64
+293 silly reify mark deleted [
+293 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-riscv64'
+293 silly reify ]
+294 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-ppc64
+295 silly reify mark deleted [
+295 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-ppc64'
+295 silly reify ]
+296 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-mips64el
+297 silly reify mark deleted [
+297 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-mips64el'
+297 silly reify ]
+298 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-loong64
+299 silly reify mark deleted [
+299 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-loong64'
+299 silly reify ]
+300 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-ia32
+301 silly reify mark deleted [
+301 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-ia32'
+301 silly reify ]
+302 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-arm64
+303 silly reify mark deleted [
+303 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-arm64'
+303 silly reify ]
+304 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-arm
+305 silly reify mark deleted [
+305 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-arm'
+305 silly reify ]
+306 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\freebsd-x64
+307 silly reify mark deleted [
+307 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\freebsd-x64'
+307 silly reify ]
+308 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\freebsd-arm64
+309 silly reify mark deleted [
+309 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\freebsd-arm64'
+309 silly reify ]
+310 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\darwin-x64
+311 silly reify mark deleted [
+311 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\darwin-x64'
+311 silly reify ]
+312 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\darwin-arm64
+313 silly reify mark deleted [
+313 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\darwin-arm64'
+313 silly reify ]
+314 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-x64
+315 silly reify mark deleted [
+315 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-x64'
+315 silly reify ]
+316 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-arm64
+317 silly reify mark deleted [
+317 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-arm64'
+317 silly reify ]
+318 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-arm
+319 silly reify mark deleted [
+319 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-arm'
+319 silly reify ]
+320 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\aix-ppc64
+321 silly reify mark deleted [
+321 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\aix-ppc64'
+321 silly reify ]
+322 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\win32-ia32
+323 silly reify mark deleted [
+323 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\win32-ia32'
+323 silly reify ]
+324 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\win32-arm64
+325 silly reify mark deleted [
+325 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\win32-arm64'
+325 silly reify ]
+326 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\sunos-x64
+327 silly reify mark deleted [
+327 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\sunos-x64'
+327 silly reify ]
+328 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\openbsd-x64
+329 silly reify mark deleted [
+329 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\openbsd-x64'
+329 silly reify ]
+330 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\netbsd-x64
+331 silly reify mark deleted [
+331 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\netbsd-x64'
+331 silly reify ]
+332 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-x64
+333 silly reify mark deleted [
+333 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-x64'
+333 silly reify ]
+334 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-s390x
+335 silly reify mark deleted [
+335 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-s390x'
+335 silly reify ]
+336 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-riscv64
+337 silly reify mark deleted [
+337 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-riscv64'
+337 silly reify ]
+338 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-ppc64
+339 silly reify mark deleted [
+339 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-ppc64'
+339 silly reify ]
+340 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-mips64el
+341 silly reify mark deleted [
+341 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-mips64el'
+341 silly reify ]
+342 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-loong64
+343 silly reify mark deleted [
+343 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-loong64'
+343 silly reify ]
+344 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-ia32
+345 silly reify mark deleted [
+345 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-ia32'
+345 silly reify ]
+346 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-arm64
+347 silly reify mark deleted [
+347 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm64'
+347 silly reify ]
+348 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-arm
+349 silly reify mark deleted [
+349 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm'
+349 silly reify ]
+350 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\freebsd-x64
+351 silly reify mark deleted [
+351 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-x64'
+351 silly reify ]
+352 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\freebsd-arm64
+353 silly reify mark deleted [
+353 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-arm64'
+353 silly reify ]
+354 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\darwin-x64
+355 silly reify mark deleted [
+355 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\darwin-x64'
+355 silly reify ]
+356 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\darwin-arm64
+357 silly reify mark deleted [
+357 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\darwin-arm64'
+357 silly reify ]
+358 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-x64
+359 silly reify mark deleted [
+359 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-x64'
+359 silly reify ]
+360 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-arm64
+361 silly reify mark deleted [
+361 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-arm64'
+361 silly reify ]
+362 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-arm
+363 silly reify mark deleted [
+363 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-arm'
+363 silly reify ]
+364 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\aix-ppc64
+365 silly reify mark deleted [
+365 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\aix-ppc64'
+365 silly reify ]
+366 http cache modern-tar@https://registry.npmmirror.com/modern-tar/-/modern-tar-0.8.7.tgz 0ms (cache hit)
+367 http cache get-east-asian-width@https://registry.npmmirror.com/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz 0ms (cache hit)
+368 http cache webdriver-bidi-protocol@https://registry.npmmirror.com/webdriver-bidi-protocol/-/webdriver-bidi-protocol-1.0.2.tgz 0ms (cache hit)
+369 http cache zod@https://registry.npmmirror.com/zod/-/zod-4.6.7.tgz 0ms (cache hit)
+370 http cache wrap-ansi@https://registry.npmmirror.com/wrap-ansi/-/wrap-ansi-9.0.2.tgz 0ms (cache hit)
+371 http cache yargs@https://registry.npmmirror.com/yargs/-/yargs-18.2.0.tgz 0ms (cache hit)
+372 http cache yargs-parser@https://registry.npmmirror.com/yargs-parser/-/yargs-parser-22.0.0.tgz 0ms (cache hit)
+373 http cache strip-ansi@https://registry.npmmirror.com/strip-ansi/-/strip-ansi-7.2.0.tgz 0ms (cache hit)
+374 http cache string-width@https://registry.npmmirror.com/string-width/-/string-width-8.3.0.tgz 0ms (cache hit)
+375 http cache emoji-regex@https://registry.npmmirror.com/emoji-regex/-/emoji-regex-10.6.0.tgz 0ms (cache hit)
+376 http cache ansi-styles@https://registry.npmmirror.com/ansi-styles/-/ansi-styles-6.2.3.tgz 0ms (cache hit)
+377 http cache puppeteer-core@https://registry.npmmirror.com/puppeteer-core/-/puppeteer-core-26.0.0.tgz 0ms (cache hit)
+378 http cache @puppeteer/browsers@https://registry.npmmirror.com/@puppeteer/browsers/-/browsers-3.3.1.tgz 0ms (cache hit)
+379 http cache devtools-protocol@https://registry.npmmirror.com/devtools-protocol/-/devtools-protocol-0.0.1724436.tgz 0ms (cache hit)
+380 http cache ansi-regex@https://registry.npmmirror.com/ansi-regex/-/ansi-regex-6.6.0.tgz 0ms (cache hit)
+381 http cache string-width@https://registry.npmmirror.com/string-width/-/string-width-7.2.0.tgz 0ms (cache hit)
+382 http cache cliui@https://registry.npmmirror.com/cliui/-/cliui-9.0.1.tgz 0ms (cache hit)
+383 http cache chromium-bidi@https://registry.npmmirror.com/chromium-bidi/-/chromium-bidi-157.0.8090-0.tgz 0ms (cache hit)
+384 http cache string-width@https://registry.npmmirror.com/string-width/-/string-width-7.2.0.tgz 0ms (cache hit)
+385 silly tarball no local data for modern-tar@https://registry.npmmirror.com/modern-tar/-/modern-tar-0.8.7.tgz. Extracting by manifest.
+386 silly tarball no local data for get-east-asian-width@https://registry.npmmirror.com/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz. Extracting by manifest.
+387 silly tarball no local data for webdriver-bidi-protocol@https://registry.npmmirror.com/webdriver-bidi-protocol/-/webdriver-bidi-protocol-1.0.2.tgz. Extracting by manifest.
+388 silly tarball no local data for wrap-ansi@https://registry.npmmirror.com/wrap-ansi/-/wrap-ansi-9.0.2.tgz. Extracting by manifest.
+389 silly tarball no local data for yargs@https://registry.npmmirror.com/yargs/-/yargs-18.2.0.tgz. Extracting by manifest.
+390 silly tarball no local data for yargs-parser@https://registry.npmmirror.com/yargs-parser/-/yargs-parser-22.0.0.tgz. Extracting by manifest.
+391 silly tarball no local data for strip-ansi@https://registry.npmmirror.com/strip-ansi/-/strip-ansi-7.2.0.tgz. Extracting by manifest.
+392 silly tarball no local data for string-width@https://registry.npmmirror.com/string-width/-/string-width-8.3.0.tgz. Extracting by manifest.
+393 silly tarball no local data for ansi-styles@https://registry.npmmirror.com/ansi-styles/-/ansi-styles-6.2.3.tgz. Extracting by manifest.
+394 silly tarball no local data for emoji-regex@https://registry.npmmirror.com/emoji-regex/-/emoji-regex-10.6.0.tgz. Extracting by manifest.
+395 silly tarball no local data for puppeteer-core@https://registry.npmmirror.com/puppeteer-core/-/puppeteer-core-26.0.0.tgz. Extracting by manifest.
+396 silly tarball no local data for @puppeteer/browsers@https://registry.npmmirror.com/@puppeteer/browsers/-/browsers-3.3.1.tgz. Extracting by manifest.
+397 silly tarball no local data for devtools-protocol@https://registry.npmmirror.com/devtools-protocol/-/devtools-protocol-0.0.1724436.tgz. Extracting by manifest.
+398 silly tarball no local data for ansi-regex@https://registry.npmmirror.com/ansi-regex/-/ansi-regex-6.6.0.tgz. Extracting by manifest.
+399 silly tarball no local data for string-width@https://registry.npmmirror.com/string-width/-/string-width-7.2.0.tgz. Extracting by manifest.
+400 silly tarball no local data for cliui@https://registry.npmmirror.com/cliui/-/cliui-9.0.1.tgz. Extracting by manifest.
+401 silly tarball no local data for chromium-bidi@https://registry.npmmirror.com/chromium-bidi/-/chromium-bidi-157.0.8090-0.tgz. Extracting by manifest.
+402 silly tarball no local data for string-width@https://registry.npmmirror.com/string-width/-/string-width-7.2.0.tgz. Extracting by manifest.
+403 http fetch GET 200 https://cdn.npmmirror.com/packages/wrap-ansi/9.0.2/wrap-ansi-9.0.2.tgz 170ms (cache miss)
+404 http fetch GET 200 https://cdn.npmmirror.com/packages/ansi-regex/6.6.0/ansi-regex-6.6.0.tgz 344ms (cache miss)
+405 http fetch GET 200 https://cdn.npmmirror.com/packages/strip-ansi/7.2.0/strip-ansi-7.2.0.tgz 354ms (cache miss)
+406 http fetch GET 200 https://cdn.npmmirror.com/packages/string-width/8.3.0/string-width-8.3.0.tgz 354ms (cache miss)
+407 http fetch GET 200 https://cdn.npmmirror.com/packages/ansi-styles/6.2.3/ansi-styles-6.2.3.tgz 356ms (cache miss)
+408 http fetch GET 200 https://cdn.npmmirror.com/packages/emoji-regex/10.6.0/emoji-regex-10.6.0.tgz 357ms (cache miss)
+409 http fetch GET 200 https://cdn.npmmirror.com/packages/string-width/7.2.0/string-width-7.2.0.tgz 359ms (cache miss)
+410 http fetch GET 200 https://cdn.npmmirror.com/packages/yargs-parser/22.0.0/yargs-parser-22.0.0.tgz 362ms (cache miss)
+411 http fetch GET 200 https://cdn.npmmirror.com/packages/get-east-asian-width/1.7.0/get-east-asian-width-1.7.0.tgz 381ms (cache miss)
+412 http fetch GET 200 https://cdn.npmmirror.com/packages/modern-tar/0.8.7/modern-tar-0.8.7.tgz 486ms (cache miss)
+413 http fetch GET 200 https://cdn.npmmirror.com/packages/webdriver-bidi-protocol/1.0.2/webdriver-bidi-protocol-1.0.2.tgz 763ms (cache miss)
+414 http fetch GET 200 https://cdn.npmmirror.com/packages/yargs/18.2.0/yargs-18.2.0.tgz 1142ms (cache miss)
+415 http fetch GET 200 https://cdn.npmmirror.com/packages/string-width/7.2.0/string-width-7.2.0.tgz 1269ms (cache miss)
+416 http fetch GET 200 https://cdn.npmmirror.com/packages/cliui/9.0.1/cliui-9.0.1.tgz 1339ms (cache miss)
+417 http fetch GET 200 https://cdn.npmmirror.com/packages/%40puppeteer/browsers/3.3.1/browsers-3.3.1.tgz 1773ms (cache miss)
+418 http fetch GET 200 https://cdn.npmmirror.com/packages/devtools-protocol/0.0.1724436/devtools-protocol-0.0.1724436.tgz 1780ms (cache miss)
+419 http fetch GET 200 https://cdn.npmmirror.com/packages/chromium-bidi/157.0.8090-0/chromium-bidi-157.0.8090-0.tgz 3679ms (cache miss)
+420 http fetch GET 200 https://cdn.npmmirror.com/packages/puppeteer-core/26.0.0/puppeteer-core-26.0.0.tgz 4973ms (cache miss)
+421 silly ADD node_modules/get-east-asian-width
+422 silly ADD node_modules/modern-tar
+423 silly ADD node_modules/webdriver-bidi-protocol
+424 silly ADD
+425 silly ADD
+426 silly ADD
+427 silly ADD
+428 silly ADD
+429 silly ADD
+430 silly ADD
+431 silly ADD
+432 silly ADD
+433 silly ADD
+434 silly ADD
+435 silly ADD
+436 silly ADD
+437 silly ADD
+438 silly ADD
+439 silly ADD
+440 silly ADD
+441 silly ADD
+442 silly ADD
+443 silly ADD
+444 silly ADD
+445 silly ADD
+446 silly ADD
+447 silly ADD
+448 silly ADD
+449 silly ADD
+450 silly ADD
+451 silly ADD
+452 silly ADD
+453 silly ADD
+454 silly ADD
+455 silly ADD
+456 silly ADD
+457 silly ADD
+458 silly ADD
+459 silly ADD
+460 silly ADD
+461 silly ADD
+462 silly ADD
+463 silly ADD
+464 silly ADD
+465 silly ADD
+466 silly ADD
+467 silly ADD
+468 silly ADD
+469 silly ADD
+470 silly ADD
+471 silly ADD
+472 silly ADD
+473 silly ADD
+474 silly CHANGE node_modules/zod
+475 silly REMOVE node_modules/yauzl
+476 silly CHANGE node_modules/yargs-parser
+477 silly CHANGE node_modules/yargs
+478 silly REMOVE node_modules/wrappy
+479 silly CHANGE node_modules/wrap-ansi
+480 silly ADD node_modules/wrap-ansi/node_modules/string-width
+481 silly ADD
+482 silly ADD
+483 silly ADD
+484 silly ADD
+485 silly ADD
+486 silly ADD
+487 silly ADD
+488 silly ADD
+489 silly ADD
+490 silly ADD
+491 silly ADD
+492 silly ADD
+493 silly ADD
+494 silly ADD
+495 silly ADD
+496 silly ADD
+497 silly ADD
+498 silly ADD
+499 silly ADD
+500 silly ADD
+501 silly ADD
+502 silly ADD
+503 silly REMOVE node_modules/unbzip2-stream
+504 silly REMOVE node_modules/tslib
+505 silly REMOVE node_modules/through
+506 silly REMOVE node_modules/text-decoder
+507 silly REMOVE node_modules/teex
+508 silly REMOVE node_modules/tar-stream
+509 silly REMOVE node_modules/tar-fs
+510 silly CHANGE node_modules/strip-ansi
+511 silly CHANGE node_modules/string-width
+512 silly REMOVE node_modules/streamx
+513 silly REMOVE node_modules/source-map
+514 silly REMOVE node_modules/socks-proxy-agent
+515 silly REMOVE node_modules/socks
+516 silly REMOVE node_modules/smart-buffer
+517 silly REMOVE node_modules/semver
+518 silly REMOVE node_modules/require-directory
+519 silly CHANGE node_modules/puppeteer-core
+520 silly REMOVE node_modules/pump
+521 silly REMOVE node_modules/proxy-from-env
+522 silly REMOVE node_modules/proxy-agent
+523 silly REMOVE node_modules/progress
+524 silly REMOVE node_modules/pend
+525 silly REMOVE node_modules/pac-resolver
+526 silly REMOVE node_modules/pac-proxy-agent
+527 silly REMOVE node_modules/once
+528 silly REMOVE node_modules/netmask
+529 silly REMOVE node_modules/ms
+530 silly REMOVE node_modules/lru-cache
+531 silly REMOVE node_modules/is-fullwidth-code-point
+532 silly REMOVE node_modules/ip-address
+533 silly REMOVE node_modules/ieee754
+534 silly REMOVE node_modules/https-proxy-agent
+535 silly REMOVE node_modules/http-proxy-agent
+536 silly REMOVE node_modules/get-uri
+537 silly REMOVE node_modules/get-stream
+538 silly REMOVE node_modules/fd-slicer
+539 silly REMOVE node_modules/fast-fifo
+540 silly REMOVE node_modules/extract-zip
+541 silly REMOVE node_modules/events-universal
+542 silly REMOVE node_modules/esutils
+543 silly REMOVE node_modules/estraverse
+544 silly REMOVE node_modules/esprima
+545 silly REMOVE node_modules/escodegen
+546 silly REMOVE node_modules/end-of-stream
+547 silly CHANGE node_modules/emoji-regex
+548 silly CHANGE node_modules/devtools-protocol
+549 silly REMOVE node_modules/degenerator
+550 silly REMOVE node_modules/debug
+551 silly REMOVE node_modules/data-uri-to-buffer
+552 silly REMOVE node_modules/color-name
+553 silly REMOVE node_modules/color-convert
+554 silly CHANGE node_modules/cliui
+555 silly ADD node_modules/cliui/node_modules/string-width
+556 silly CHANGE node_modules/chromium-bidi
+557 silly REMOVE node_modules/buffer-crc32
+558 silly REMOVE node_modules/buffer
+559 silly REMOVE node_modules/basic-ftp
+560 silly REMOVE node_modules/base64-js
+561 silly REMOVE node_modules/bare-url
+562 silly REMOVE node_modules/bare-stream
+563 silly REMOVE node_modules/bare-path
+564 silly REMOVE node_modules/bare-fs
+565 silly REMOVE node_modules/bare-events
+566 silly REMOVE node_modules/bare-buffer
+567 silly REMOVE node_modules/b4a
+568 silly REMOVE node_modules/ast-types
+569 silly CHANGE node_modules/ansi-styles
+570 silly CHANGE node_modules/ansi-regex
+571 silly REMOVE node_modules/agent-base
+572 silly REMOVE node_modules/@types/yauzl
+573 silly REMOVE node_modules/@tootallnate/quickjs-emscripten
+574 silly CHANGE node_modules/@puppeteer/browsers
+575 verbose cwd D:\work\biaozhu\userFeedBack\task-data\45006\workspace
+576 verbose os Windows_NT 10.0.26200
+577 verbose node v22.21.0
+578 verbose npm  v10.9.4
+579 verbose exit 0
+580 info ok

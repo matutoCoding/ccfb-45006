@@ -1,0 +1,1144 @@
+0 verbose cli D:\install\work\nodejs\node.exe D:\install\work\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:D:\install\work\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install puppeteer-core@23
+8 verbose argv "install" "--save-dev" "puppeteer-core@23" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T18_04_53_143Z-
+10 verbose logfile D:\work\biaozhu\userFeedBack\task-data\45006\workspace\tmpnpm-cache\_logs\2026-12-07T18_04_53_143Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest puppeteer-core@23
+16 silly packumentCache full:https://registry.npmmirror.com/puppeteer-core cache-miss
+17 http fetch GET 200 https://registry.npmmirror.com/puppeteer-core 150ms (cache miss)
+18 silly packumentCache full:https://registry.npmmirror.com/puppeteer-core set size:235677 disposed:false
+19 silly placeDep ROOT puppeteer-core@23.11.1 OK for: fundus-mosaic-studio@1.0.0 want: 23
+20 silly fetch manifest @puppeteer/browsers@2.6.1
+21 silly packumentCache full:https://registry.npmmirror.com/@puppeteer%2fbrowsers cache-miss
+22 silly fetch manifest debug@^4.4.0
+23 silly packumentCache full:https://registry.npmmirror.com/debug cache-miss
+24 silly fetch manifest chromium-bidi@0.11.0
+25 silly packumentCache full:https://registry.npmmirror.com/chromium-bidi cache-miss
+26 silly fetch manifest devtools-protocol@0.0.1367902
+27 silly packumentCache full:https://registry.npmmirror.com/devtools-protocol cache-miss
+28 silly fetch manifest typed-query-selector@^2.12.0
+29 silly packumentCache full:https://registry.npmmirror.com/typed-query-selector cache-miss
+30 silly fetch manifest ws@^8.18.0
+31 silly packumentCache full:https://registry.npmmirror.com/ws cache-miss
+32 http fetch GET 200 https://registry.npmmirror.com/@puppeteer%2fbrowsers 67ms (cache miss)
+33 silly packumentCache full:https://registry.npmmirror.com/@puppeteer%2fbrowsers set size:53576 disposed:false
+34 http fetch GET 200 https://registry.npmmirror.com/debug 85ms (cache revalidated)
+35 silly packumentCache full:https://registry.npmmirror.com/debug set size:163683 disposed:false
+36 http fetch GET 200 https://registry.npmmirror.com/ws 101ms (cache revalidated)
+37 silly packumentCache full:https://registry.npmmirror.com/ws set size:453482 disposed:false
+38 http fetch GET 200 https://registry.npmmirror.com/typed-query-selector 110ms (cache miss)
+39 silly packumentCache full:https://registry.npmmirror.com/typed-query-selector set size:23321 disposed:false
+40 http fetch GET 200 https://registry.npmmirror.com/chromium-bidi 143ms (cache miss)
+41 silly packumentCache full:https://registry.npmmirror.com/chromium-bidi set size:248477 disposed:false
+42 http fetch GET 200 https://registry.npmmirror.com/devtools-protocol 162ms (cache miss)
+43 silly packumentCache full:https://registry.npmmirror.com/devtools-protocol set size:579836 disposed:false
+44 silly fetch manifest bufferutil@^4.0.1
+45 silly packumentCache full:https://registry.npmmirror.com/bufferutil cache-miss
+46 http fetch GET 200 https://registry.npmmirror.com/bufferutil 26ms (cache revalidated)
+47 silly packumentCache full:https://registry.npmmirror.com/bufferutil set size:49615 disposed:false
+48 silly fetch manifest utf-8-validate@>=5.0.2
+49 silly packumentCache full:https://registry.npmmirror.com/utf-8-validate cache-miss
+50 http fetch GET 200 https://registry.npmmirror.com/utf-8-validate 31ms (cache revalidated)
+51 silly packumentCache full:https://registry.npmmirror.com/utf-8-validate set size:72498 disposed:false
+52 silly placeDep ROOT @puppeteer/browsers@2.6.1 OK for: puppeteer-core@23.11.1 want: 2.6.1
+53 silly placeDep ROOT chromium-bidi@0.11.0 OK for: puppeteer-core@23.11.1 want: 0.11.0
+54 silly placeDep ROOT devtools-protocol@0.0.1367902 OK for: chromium-bidi@0.11.0 want: *
+55 silly placeDep ROOT debug@4.4.3 OK for: puppeteer-core@23.11.1 want: ^4.4.0
+56 silly placeDep ROOT typed-query-selector@2.12.4 OK for: puppeteer-core@23.11.1 want: ^2.12.0
+57 silly placeDep ROOT ws@8.23.1 OK for: puppeteer-core@23.11.1 want: ^8.18.0
+58 silly fetch manifest extract-zip@^2.0.1
+59 silly packumentCache full:https://registry.npmmirror.com/extract-zip cache-miss
+60 silly fetch manifest progress@^2.0.3
+61 silly packumentCache full:https://registry.npmmirror.com/progress cache-miss
+62 silly fetch manifest proxy-agent@^6.5.0
+63 silly packumentCache full:https://registry.npmmirror.com/proxy-agent cache-miss
+64 silly fetch manifest tar-fs@^3.0.6
+65 silly packumentCache full:https://registry.npmmirror.com/tar-fs cache-miss
+66 silly fetch manifest unbzip2-stream@^1.4.3
+67 silly packumentCache full:https://registry.npmmirror.com/unbzip2-stream cache-miss
+68 silly fetch manifest yargs@^17.7.2
+69 silly packumentCache full:https://registry.npmmirror.com/yargs cache-miss
+70 silly fetch manifest semver@^7.6.3
+71 silly packumentCache full:https://registry.npmmirror.com/semver cache-miss
+72 silly fetch manifest mitt@3.0.1
+73 silly packumentCache full:https://registry.npmmirror.com/mitt cache-miss
+74 silly fetch manifest zod@3.23.8
+75 silly packumentCache full:https://registry.npmmirror.com/zod cache-miss
+76 silly fetch manifest ms@^2.1.3
+77 silly packumentCache full:https://registry.npmmirror.com/ms cache-miss
+78 http fetch GET 200 https://registry.npmmirror.com/tar-fs 39ms (cache miss)
+79 silly packumentCache full:https://registry.npmmirror.com/tar-fs set size:25233 disposed:false
+80 http fetch GET 200 https://registry.npmmirror.com/yargs 41ms (cache revalidated)
+81 silly packumentCache full:https://registry.npmmirror.com/yargs set size:682272 disposed:false
+82 http fetch GET 200 https://registry.npmmirror.com/semver 53ms (cache miss)
+83 silly packumentCache full:https://registry.npmmirror.com/semver set size:49445 disposed:false
+84 http fetch GET 200 https://registry.npmmirror.com/progress 60ms (cache miss)
+85 silly packumentCache full:https://registry.npmmirror.com/progress set size:6905 disposed:false
+86 http fetch GET 200 https://registry.npmmirror.com/proxy-agent 62ms (cache miss)
+87 silly packumentCache full:https://registry.npmmirror.com/proxy-agent set size:16581 disposed:false
+88 http fetch GET 200 https://registry.npmmirror.com/mitt 67ms (cache miss)
+89 silly packumentCache full:https://registry.npmmirror.com/mitt set size:9925 disposed:false
+90 http fetch GET 200 https://registry.npmmirror.com/zod 76ms (cache revalidated)
+91 silly packumentCache full:https://registry.npmmirror.com/zod set size:4087069 disposed:false
+92 http fetch GET 200 https://registry.npmmirror.com/ms 108ms (cache revalidated)
+93 silly packumentCache full:https://registry.npmmirror.com/ms set size:126047 disposed:false
+94 http fetch GET 200 https://registry.npmmirror.com/extract-zip 131ms (cache miss)
+95 silly packumentCache full:https://registry.npmmirror.com/extract-zip set size:8361 disposed:false
+96 http fetch GET 200 https://registry.npmmirror.com/unbzip2-stream 132ms (cache miss)
+97 silly packumentCache full:https://registry.npmmirror.com/unbzip2-stream set size:8517 disposed:false
+98 silly placeDep ROOT extract-zip@2.0.1 OK for: @puppeteer/browsers@2.6.1 want: ^2.0.1
+99 silly placeDep ROOT progress@2.0.3 OK for: @puppeteer/browsers@2.6.1 want: ^2.0.3
+100 silly placeDep ROOT proxy-agent@6.5.0 OK for: @puppeteer/browsers@2.6.1 want: ^6.5.0
+101 silly placeDep ROOT semver@7.8.6 OK for: @puppeteer/browsers@2.6.1 want: ^7.6.3
+102 silly placeDep ROOT tar-fs@3.1.4 OK for: @puppeteer/browsers@2.6.1 want: ^3.0.6
+103 silly placeDep ROOT unbzip2-stream@1.4.3 OK for: @puppeteer/browsers@2.6.1 want: ^1.4.3
+104 silly placeDep ROOT yargs@17.7.3 OK for: @puppeteer/browsers@2.6.1 want: ^17.7.2
+105 silly fetch manifest get-stream@^5.1.0
+106 silly packumentCache full:https://registry.npmmirror.com/get-stream cache-miss
+107 silly fetch manifest yauzl@^2.10.0
+108 silly packumentCache full:https://registry.npmmirror.com/yauzl cache-miss
+109 silly fetch manifest @types/yauzl@^2.9.1
+110 silly packumentCache full:https://registry.npmmirror.com/@types%2fyauzl cache-miss
+111 silly fetch manifest agent-base@^7.1.2
+112 silly packumentCache full:https://registry.npmmirror.com/agent-base cache-miss
+113 silly fetch manifest http-proxy-agent@^7.0.1
+114 silly packumentCache full:https://registry.npmmirror.com/http-proxy-agent cache-miss
+115 silly fetch manifest https-proxy-agent@^7.0.6
+116 silly packumentCache full:https://registry.npmmirror.com/https-proxy-agent cache-miss
+117 silly fetch manifest lru-cache@^7.14.1
+118 silly packumentCache full:https://registry.npmmirror.com/lru-cache cache-miss
+119 silly fetch manifest pac-proxy-agent@^7.1.0
+120 silly packumentCache full:https://registry.npmmirror.com/pac-proxy-agent cache-miss
+121 silly fetch manifest proxy-from-env@^1.1.0
+122 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env cache-miss
+123 silly fetch manifest socks-proxy-agent@^8.0.5
+124 silly packumentCache full:https://registry.npmmirror.com/socks-proxy-agent cache-miss
+125 silly fetch manifest pump@^3.0.0
+126 silly packumentCache full:https://registry.npmmirror.com/pump cache-miss
+127 http fetch GET 200 https://registry.npmmirror.com/http-proxy-agent 86ms (cache miss)
+128 silly packumentCache full:https://registry.npmmirror.com/http-proxy-agent set size:11534 disposed:false
+129 silly fetch manifest tar-stream@^3.3.0
+130 silly packumentCache full:https://registry.npmmirror.com/tar-stream cache-miss
+131 http fetch GET 200 https://registry.npmmirror.com/get-stream 90ms (cache miss)
+132 silly packumentCache full:https://registry.npmmirror.com/get-stream set size:11935 disposed:false
+133 silly fetch manifest bare-fs@^4.0.1
+134 silly packumentCache full:https://registry.npmmirror.com/bare-fs cache-miss
+135 http fetch GET 200 https://registry.npmmirror.com/proxy-from-env 92ms (cache miss)
+136 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env set size:6518 disposed:false
+137 silly fetch manifest bare-path@^3.0.0
+138 silly packumentCache full:https://registry.npmmirror.com/bare-path cache-miss
+139 http fetch GET 200 https://registry.npmmirror.com/agent-base 99ms (cache miss)
+140 silly packumentCache full:https://registry.npmmirror.com/agent-base set size:13928 disposed:false
+141 silly fetch manifest buffer@^5.2.1
+142 silly packumentCache full:https://registry.npmmirror.com/buffer cache-miss
+143 http fetch GET 200 https://registry.npmmirror.com/https-proxy-agent 108ms (cache miss)
+144 silly packumentCache full:https://registry.npmmirror.com/https-proxy-agent set size:16374 disposed:false
+145 silly fetch manifest through@^2.3.8
+146 silly packumentCache full:https://registry.npmmirror.com/through cache-miss
+147 http fetch GET 200 https://registry.npmmirror.com/pac-proxy-agent 116ms (cache miss)
+148 silly packumentCache full:https://registry.npmmirror.com/pac-proxy-agent set size:14037 disposed:false
+149 silly fetch manifest cliui@^8.0.1
+150 silly packumentCache full:https://registry.npmmirror.com/cliui cache-miss
+151 http fetch GET 200 https://registry.npmmirror.com/yauzl 120ms (cache miss)
+152 silly packumentCache full:https://registry.npmmirror.com/yauzl set size:32191 disposed:false
+153 silly fetch manifest escalade@^3.1.1
+154 silly packumentCache full:https://registry.npmmirror.com/escalade cache-miss
+155 http fetch GET 200 https://registry.npmmirror.com/lru-cache 126ms (cache revalidated)
+156 silly packumentCache full:https://registry.npmmirror.com/lru-cache set size:467861 disposed:false
+157 silly fetch manifest get-caller-file@^2.0.5
+158 silly packumentCache full:https://registry.npmmirror.com/get-caller-file cache-miss
+159 http fetch GET 200 https://registry.npmmirror.com/@types%2fyauzl 142ms (cache miss)
+160 silly packumentCache full:https://registry.npmmirror.com/@types%2fyauzl set size:5059 disposed:false
+161 silly fetch manifest require-directory@^2.1.1
+162 silly packumentCache full:https://registry.npmmirror.com/require-directory cache-miss
+163 http fetch GET 200 https://registry.npmmirror.com/socks-proxy-agent 145ms (cache miss)
+164 silly packumentCache full:https://registry.npmmirror.com/socks-proxy-agent set size:20749 disposed:false
+165 silly fetch manifest string-width@^4.2.3
+166 silly packumentCache full:https://registry.npmmirror.com/string-width cache-miss
+167 http fetch GET 200 https://registry.npmmirror.com/tar-stream 62ms (cache miss)
+168 silly packumentCache full:https://registry.npmmirror.com/tar-stream set size:24026 disposed:false
+169 silly fetch manifest y18n@^5.0.5
+170 silly packumentCache full:https://registry.npmmirror.com/y18n cache-miss
+171 http fetch GET 200 https://registry.npmmirror.com/pump 152ms (cache miss)
+172 silly packumentCache full:https://registry.npmmirror.com/pump set size:8865 disposed:false
+173 silly fetch manifest yargs-parser@^21.1.1
+174 silly packumentCache full:https://registry.npmmirror.com/yargs-parser cache-miss
+175 http fetch GET 200 https://registry.npmmirror.com/get-caller-file 29ms (cache revalidated)
+176 silly packumentCache full:https://registry.npmmirror.com/get-caller-file set size:19572 disposed:false
+177 http fetch GET 200 https://registry.npmmirror.com/cliui 47ms (cache revalidated)
+178 silly packumentCache full:https://registry.npmmirror.com/cliui set size:61361 disposed:false
+179 http fetch GET 200 https://registry.npmmirror.com/require-directory 29ms (cache revalidated)
+180 silly packumentCache full:https://registry.npmmirror.com/require-directory set size:26456 disposed:false
+181 http fetch GET 200 https://registry.npmmirror.com/string-width 28ms (cache revalidated)
+182 silly packumentCache full:https://registry.npmmirror.com/string-width set size:69325 disposed:false
+183 http fetch GET 200 https://registry.npmmirror.com/bare-path 87ms (cache miss)
+184 silly packumentCache full:https://registry.npmmirror.com/bare-path set size:7391 disposed:false
+185 http fetch GET 200 https://registry.npmmirror.com/yargs-parser 32ms (cache revalidated)
+186 silly packumentCache full:https://registry.npmmirror.com/yargs-parser set size:193341 disposed:false
+187 http fetch GET 200 https://registry.npmmirror.com/y18n 36ms (cache revalidated)
+188 silly packumentCache full:https://registry.npmmirror.com/y18n set size:47170 disposed:false
+189 http fetch GET 200 https://registry.npmmirror.com/bare-fs 103ms (cache miss)
+190 silly packumentCache full:https://registry.npmmirror.com/bare-fs set size:37754 disposed:false
+191 http fetch GET 200 https://registry.npmmirror.com/buffer 91ms (cache miss)
+192 silly packumentCache full:https://registry.npmmirror.com/buffer set size:45435 disposed:false
+193 http fetch GET 200 https://registry.npmmirror.com/through 99ms (cache miss)
+194 silly packumentCache full:https://registry.npmmirror.com/through set size:7128 disposed:false
+195 http fetch GET 200 https://registry.npmmirror.com/escalade 106ms (cache revalidated)
+196 silly packumentCache full:https://registry.npmmirror.com/escalade set size:26187 disposed:false
+197 silly placeDep ROOT mitt@3.0.1 OK for: chromium-bidi@0.11.0 want: 3.0.1
+198 silly placeDep ROOT zod@3.23.8 OK for: chromium-bidi@0.11.0 want: 3.23.8
+199 silly placeDep ROOT ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+200 silly placeDep ROOT @types/yauzl@2.10.3 OK for: extract-zip@2.0.1 want: ^2.9.1
+201 silly placeDep ROOT get-stream@5.2.0 OK for: extract-zip@2.0.1 want: ^5.1.0
+202 silly placeDep ROOT yauzl@2.10.0 OK for: extract-zip@2.0.1 want: ^2.10.0
+203 silly fetch manifest @types/node@*
+204 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode cache-miss
+205 silly fetch manifest fd-slicer@~1.1.0
+206 silly packumentCache full:https://registry.npmmirror.com/fd-slicer cache-miss
+207 silly fetch manifest buffer-crc32@~0.2.3
+208 silly packumentCache full:https://registry.npmmirror.com/buffer-crc32 cache-miss
+209 http fetch GET 200 https://registry.npmmirror.com/buffer-crc32 28ms (cache miss)
+210 silly packumentCache full:https://registry.npmmirror.com/buffer-crc32 set size:8666 disposed:false
+211 http fetch GET 200 https://registry.npmmirror.com/@types%2fnode 62ms (cache revalidated)
+212 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode set size:10476297 disposed:false
+213 http fetch GET 200 https://registry.npmmirror.com/fd-slicer 138ms (cache miss)
+214 silly packumentCache full:https://registry.npmmirror.com/fd-slicer set size:6184 disposed:false
+215 silly placeDep ROOT @types/node@26.6.11 OK for: @types/yauzl@2.10.3 want: *
+216 silly fetch manifest undici-types@~8.9.0
+217 silly packumentCache full:https://registry.npmmirror.com/undici-types cache-miss
+218 http fetch GET 200 https://registry.npmmirror.com/undici-types 40ms (cache revalidated)
+219 silly packumentCache full:https://registry.npmmirror.com/undici-types set size:326645 disposed:false
+220 silly placeDep ROOT undici-types@8.9.0 OK for: @types/node@26.6.11 want: ~8.9.0
+221 silly placeDep ROOT pump@3.0.4 OK for: get-stream@5.2.0 want: ^3.0.0
+222 silly fetch manifest end-of-stream@^1.1.0
+223 silly packumentCache full:https://registry.npmmirror.com/end-of-stream cache-miss
+224 silly fetch manifest once@^1.3.1
+225 silly packumentCache full:https://registry.npmmirror.com/once cache-miss
+226 http fetch GET 200 https://registry.npmmirror.com/once 22ms (cache revalidated)
+227 silly packumentCache full:https://registry.npmmirror.com/once set size:11112 disposed:false
+228 http fetch GET 200 https://registry.npmmirror.com/end-of-stream 77ms (cache miss)
+229 silly packumentCache full:https://registry.npmmirror.com/end-of-stream set size:5278 disposed:false
+230 silly placeDep ROOT agent-base@7.1.4 OK for: proxy-agent@6.5.0 want: ^7.1.2
+231 silly placeDep ROOT http-proxy-agent@7.0.2 OK for: proxy-agent@6.5.0 want: ^7.0.1
+232 silly placeDep ROOT https-proxy-agent@7.0.6 OK for: proxy-agent@6.5.0 want: ^7.0.6
+233 silly placeDep ROOT lru-cache@7.18.3 OK for: proxy-agent@6.5.0 want: ^7.14.1
+234 silly placeDep ROOT pac-proxy-agent@7.2.0 OK for: proxy-agent@6.5.0 want: ^7.1.0
+235 silly placeDep ROOT proxy-from-env@1.1.0 OK for: proxy-agent@6.5.0 want: ^1.1.0
+236 silly placeDep ROOT socks-proxy-agent@8.0.5 OK for: proxy-agent@6.5.0 want: ^8.0.5
+237 silly fetch manifest @tootallnate/quickjs-emscripten@^0.23.0
+238 silly packumentCache full:https://registry.npmmirror.com/@tootallnate%2fquickjs-emscripten cache-miss
+239 silly fetch manifest get-uri@^6.0.1
+240 silly packumentCache full:https://registry.npmmirror.com/get-uri cache-miss
+241 silly fetch manifest pac-resolver@^7.0.1
+242 silly packumentCache full:https://registry.npmmirror.com/pac-resolver cache-miss
+243 silly fetch manifest socks@^2.8.3
+244 silly packumentCache full:https://registry.npmmirror.com/socks cache-miss
+245 http fetch GET 200 https://registry.npmmirror.com/@tootallnate%2fquickjs-emscripten 27ms (cache miss)
+246 silly packumentCache full:https://registry.npmmirror.com/@tootallnate%2fquickjs-emscripten set size:11157 disposed:false
+247 http fetch GET 200 https://registry.npmmirror.com/get-uri 29ms (cache miss)
+248 silly packumentCache full:https://registry.npmmirror.com/get-uri set size:14247 disposed:false
+249 http fetch GET 200 https://registry.npmmirror.com/pac-resolver 33ms (cache miss)
+250 silly packumentCache full:https://registry.npmmirror.com/pac-resolver set size:13532 disposed:false
+251 http fetch GET 200 https://registry.npmmirror.com/socks 35ms (cache miss)
+252 silly packumentCache full:https://registry.npmmirror.com/socks set size:30224 disposed:false
+253 silly placeDep ROOT @tootallnate/quickjs-emscripten@0.23.0 OK for: pac-proxy-agent@7.2.0 want: ^0.23.0
+254 silly placeDep ROOT get-uri@6.0.5 OK for: pac-proxy-agent@7.2.0 want: ^6.0.1
+255 silly placeDep ROOT pac-resolver@7.0.1 OK for: pac-proxy-agent@7.2.0 want: ^7.0.1
+256 silly fetch manifest basic-ftp@^5.0.2
+257 silly packumentCache full:https://registry.npmmirror.com/basic-ftp cache-miss
+258 silly fetch manifest data-uri-to-buffer@^6.0.2
+259 silly packumentCache full:https://registry.npmmirror.com/data-uri-to-buffer cache-miss
+260 silly fetch manifest degenerator@^5.0.0
+261 silly packumentCache full:https://registry.npmmirror.com/degenerator cache-miss
+262 silly fetch manifest netmask@^2.0.2
+263 silly packumentCache full:https://registry.npmmirror.com/netmask cache-miss
+264 http fetch GET 200 https://registry.npmmirror.com/netmask 28ms (cache miss)
+265 silly packumentCache full:https://registry.npmmirror.com/netmask set size:6801 disposed:false
+266 http fetch GET 200 https://registry.npmmirror.com/data-uri-to-buffer 31ms (cache miss)
+267 silly packumentCache full:https://registry.npmmirror.com/data-uri-to-buffer set size:10542 disposed:false
+268 http fetch GET 200 https://registry.npmmirror.com/degenerator 31ms (cache miss)
+269 silly packumentCache full:https://registry.npmmirror.com/degenerator set size:16194 disposed:false
+270 http fetch GET 200 https://registry.npmmirror.com/basic-ftp 33ms (cache miss)
+271 silly packumentCache full:https://registry.npmmirror.com/basic-ftp set size:47566 disposed:false
+272 silly placeDep ROOT basic-ftp@5.3.1 OK for: get-uri@6.0.5 want: ^5.0.2
+273 silly placeDep ROOT data-uri-to-buffer@6.0.2 OK for: get-uri@6.0.5 want: ^6.0.2
+274 silly placeDep ROOT degenerator@5.0.1 OK for: pac-resolver@7.0.1 want: ^5.0.0
+275 silly placeDep ROOT netmask@2.1.2 OK for: pac-resolver@7.0.1 want: ^2.0.2
+276 silly fetch manifest ast-types@^0.13.4
+277 silly packumentCache full:https://registry.npmmirror.com/ast-types cache-miss
+278 silly fetch manifest escodegen@^2.1.0
+279 silly packumentCache full:https://registry.npmmirror.com/escodegen cache-miss
+280 silly fetch manifest esprima@^4.0.1
+281 silly packumentCache full:https://registry.npmmirror.com/esprima cache-miss
+282 http fetch GET 200 https://registry.npmmirror.com/esprima 29ms (cache miss)
+283 silly packumentCache full:https://registry.npmmirror.com/esprima set size:16770 disposed:false
+284 http fetch GET 200 https://registry.npmmirror.com/escodegen 36ms (cache miss)
+285 silly packumentCache full:https://registry.npmmirror.com/escodegen set size:18424 disposed:false
+286 http fetch GET 200 https://registry.npmmirror.com/ast-types 46ms (cache miss)
+287 silly packumentCache full:https://registry.npmmirror.com/ast-types set size:53798 disposed:false
+288 silly placeDep ROOT ast-types@0.13.4 OK for: degenerator@5.0.1 want: ^0.13.4
+289 silly placeDep ROOT escodegen@2.1.0 OK for: degenerator@5.0.1 want: ^2.1.0
+290 silly placeDep ROOT esprima@4.0.1 OK for: degenerator@5.0.1 want: ^4.0.1
+291 silly fetch manifest tslib@^2.0.1
+292 silly packumentCache full:https://registry.npmmirror.com/tslib cache-miss
+293 silly fetch manifest estraverse@^5.2.0
+294 silly packumentCache full:https://registry.npmmirror.com/estraverse cache-miss
+295 silly fetch manifest esutils@^2.0.2
+296 silly packumentCache full:https://registry.npmmirror.com/esutils cache-miss
+297 silly fetch manifest source-map@~0.6.1
+298 silly packumentCache full:https://registry.npmmirror.com/source-map cache-miss
+299 http fetch GET 200 https://registry.npmmirror.com/tslib 14ms (cache miss)
+300 silly packumentCache full:https://registry.npmmirror.com/tslib set size:33947 disposed:false
+301 http fetch GET 200 https://registry.npmmirror.com/estraverse 27ms (cache miss)
+302 silly packumentCache full:https://registry.npmmirror.com/estraverse set size:10988 disposed:false
+303 http fetch GET 200 https://registry.npmmirror.com/esutils 29ms (cache miss)
+304 silly packumentCache full:https://registry.npmmirror.com/esutils set size:6036 disposed:false
+305 http fetch GET 200 https://registry.npmmirror.com/source-map 30ms (cache miss)
+306 silly packumentCache full:https://registry.npmmirror.com/source-map set size:34926 disposed:false
+307 silly placeDep ROOT tslib@2.9.1 OK for: ast-types@0.13.4 want: ^2.0.1
+308 silly placeDep ROOT estraverse@5.3.0 OK for: escodegen@2.1.0 want: ^5.2.0
+309 silly placeDep ROOT esutils@2.0.3 OK for: escodegen@2.1.0 want: ^2.0.2
+310 silly placeDep ROOT source-map@0.6.1 OK for: escodegen@2.1.0 want: ~0.6.1
+311 silly placeDep ROOT end-of-stream@1.4.5 OK for: pump@3.0.4 want: ^1.1.0
+312 silly placeDep ROOT once@1.4.0 OK for: pump@3.0.4 want: ^1.3.1
+313 silly fetch manifest once@^1.4.0
+314 silly packumentCache full:https://registry.npmmirror.com/once cache-hit
+315 silly fetch manifest wrappy@1
+316 silly packumentCache full:https://registry.npmmirror.com/wrappy cache-miss
+317 http fetch GET 200 https://registry.npmmirror.com/wrappy 14ms (cache revalidated)
+318 silly packumentCache full:https://registry.npmmirror.com/wrappy set size:6604 disposed:false
+319 silly placeDep ROOT wrappy@1.0.2 OK for: once@1.4.0 want: 1
+320 silly placeDep ROOT socks@2.8.11 OK for: socks-proxy-agent@8.0.5 want: ^2.8.3
+321 silly fetch manifest ip-address@^10.1.1
+322 silly packumentCache full:https://registry.npmmirror.com/ip-address cache-miss
+323 silly fetch manifest smart-buffer@^4.2.0
+324 silly packumentCache full:https://registry.npmmirror.com/smart-buffer cache-miss
+325 http fetch GET 200 https://registry.npmmirror.com/smart-buffer 25ms (cache miss)
+326 silly packumentCache full:https://registry.npmmirror.com/smart-buffer set size:16293 disposed:false
+327 http fetch GET 200 https://registry.npmmirror.com/ip-address 36ms (cache revalidated)
+328 silly packumentCache full:https://registry.npmmirror.com/ip-address set size:225147 disposed:false
+329 silly placeDep ROOT ip-address@10.7.7 OK for: socks@2.8.11 want: ^10.1.1
+330 silly placeDep ROOT smart-buffer@4.2.0 OK for: socks@2.8.11 want: ^4.2.0
+331 silly fetch manifest bare-buffer@*
+332 silly packumentCache full:https://registry.npmmirror.com/bare-buffer cache-miss
+333 http fetch GET 200 https://registry.npmmirror.com/bare-buffer 79ms (cache miss)
+334 silly packumentCache full:https://registry.npmmirror.com/bare-buffer set size:24253 disposed:false
+335 silly placeDep ROOT bare-fs@4.8.8 OK for: tar-fs@3.1.4 want: ^4.0.1
+336 silly placeDep ROOT bare-path@3.1.3 OK for: tar-fs@3.1.4 want: ^3.0.0
+337 silly placeDep ROOT tar-stream@3.3.0 OK for: tar-fs@3.1.4 want: ^3.3.0
+338 silly fetch manifest bare-url@^2.2.2
+339 silly packumentCache full:https://registry.npmmirror.com/bare-url cache-miss
+340 silly fetch manifest bare-events@^2.5.4
+341 silly packumentCache full:https://registry.npmmirror.com/bare-events cache-miss
+342 silly fetch manifest bare-stream@^2.6.4
+343 silly packumentCache full:https://registry.npmmirror.com/bare-stream cache-miss
+344 silly fetch manifest b4a@^1.9.0
+345 silly packumentCache full:https://registry.npmmirror.com/b4a cache-miss
+346 silly fetch manifest streamx@^2.28.1
+347 silly packumentCache full:https://registry.npmmirror.com/streamx cache-miss
+348 silly fetch manifest fast-fifo@^1.3.2
+349 silly packumentCache full:https://registry.npmmirror.com/fast-fifo cache-miss
+350 http fetch GET 200 https://registry.npmmirror.com/bare-url 33ms (cache miss)
+351 silly packumentCache full:https://registry.npmmirror.com/bare-url set size:29545 disposed:false
+352 http fetch GET 200 https://registry.npmmirror.com/fast-fifo 83ms (cache miss)
+353 silly packumentCache full:https://registry.npmmirror.com/fast-fifo set size:4763 disposed:false
+354 http fetch GET 200 https://registry.npmmirror.com/b4a 86ms (cache miss)
+355 silly packumentCache full:https://registry.npmmirror.com/b4a set size:23164 disposed:false
+356 http fetch GET 200 https://registry.npmmirror.com/bare-events 88ms (cache miss)
+357 silly packumentCache full:https://registry.npmmirror.com/bare-events set size:14716 disposed:false
+358 http fetch GET 200 https://registry.npmmirror.com/streamx 89ms (cache miss)
+359 silly packumentCache full:https://registry.npmmirror.com/streamx set size:36688 disposed:false
+360 http fetch GET 200 https://registry.npmmirror.com/bare-stream 91ms (cache miss)
+361 silly packumentCache full:https://registry.npmmirror.com/bare-stream set size:19359 disposed:false
+362 silly fetch manifest bare-abort-controller@*
+363 silly packumentCache full:https://registry.npmmirror.com/bare-abort-controller cache-miss
+364 http fetch GET 200 https://registry.npmmirror.com/bare-abort-controller 23ms (cache miss)
+365 silly packumentCache full:https://registry.npmmirror.com/bare-abort-controller set size:3803 disposed:false
+366 silly placeDep ROOT bare-events@2.10.3 OK for: bare-fs@4.8.8 want: ^2.5.4
+367 silly placeDep ROOT bare-stream@2.13.4 OK for: bare-fs@4.8.8 want: ^2.6.4
+368 silly placeDep ROOT bare-url@2.7.0 OK for: bare-fs@4.8.8 want: ^2.2.2
+369 silly fetch manifest b4a@^1.8.1
+370 silly packumentCache full:https://registry.npmmirror.com/b4a cache-hit
+371 silly fetch manifest teex@^1.0.1
+372 silly packumentCache full:https://registry.npmmirror.com/teex cache-miss
+373 silly fetch manifest streamx@^2.25.0
+374 silly packumentCache full:https://registry.npmmirror.com/streamx cache-hit
+375 silly fetch manifest bare-buffer@^3.0.0
+376 silly packumentCache full:https://registry.npmmirror.com/bare-buffer cache-hit
+377 http fetch GET 200 https://registry.npmmirror.com/teex 77ms (cache miss)
+378 silly packumentCache full:https://registry.npmmirror.com/teex set size:3025 disposed:false
+379 silly fetch manifest react-native-b4a@*
+380 silly packumentCache full:https://registry.npmmirror.com/react-native-b4a cache-miss
+381 http fetch GET 200 https://registry.npmmirror.com/react-native-b4a 26ms (cache miss)
+382 silly packumentCache full:https://registry.npmmirror.com/react-native-b4a set size:3805 disposed:false
+383 silly fetch manifest react@*
+384 silly packumentCache full:https://registry.npmmirror.com/react cache-miss
+385 http fetch GET 200 https://registry.npmmirror.com/react 149ms (cache updated)
+386 silly packumentCache full:https://registry.npmmirror.com/react set size:1306465 disposed:false
+387 silly fetch manifest react-native@*
+388 silly packumentCache full:https://registry.npmmirror.com/react-native cache-miss
+389 http fetch GET 200 https://registry.npmmirror.com/react-native 174ms (cache miss)
+390 silly packumentCache full:https://registry.npmmirror.com/react-native set size:1850415 disposed:false
+391 silly fetch manifest @types/react@^19.1.1
+392 silly packumentCache full:https://registry.npmmirror.com/@types%2freact cache-miss
+393 http fetch GET 200 https://registry.npmmirror.com/@types%2freact 57ms (cache miss)
+394 silly packumentCache full:https://registry.npmmirror.com/@types%2freact set size:341913 disposed:false
+395 silly placeDep ROOT b4a@1.9.1 OK for: bare-stream@2.13.4 want: ^1.8.1
+396 silly placeDep ROOT streamx@2.28.1 OK for: bare-stream@2.13.4 want: ^2.25.0
+397 silly placeDep ROOT teex@1.0.1 OK for: bare-stream@2.13.4 want: ^1.0.1
+398 silly fetch manifest text-decoder@^1.1.0
+399 silly packumentCache full:https://registry.npmmirror.com/text-decoder cache-miss
+400 silly fetch manifest events-universal@^1.0.0
+401 silly packumentCache full:https://registry.npmmirror.com/events-universal cache-miss
+402 http fetch GET 200 https://registry.npmmirror.com/events-universal 77ms (cache miss)
+403 silly packumentCache full:https://registry.npmmirror.com/events-universal set size:1642 disposed:false
+404 http fetch GET 200 https://registry.npmmirror.com/text-decoder 95ms (cache miss)
+405 silly packumentCache full:https://registry.npmmirror.com/text-decoder set size:5498 disposed:false
+406 silly placeDep ROOT bare-buffer@3.7.4 OK for: bare-url@2.7.0 want: ^3.0.0
+407 silly placeDep ROOT events-universal@1.0.1 OK for: streamx@2.28.1 want: ^1.0.0
+408 silly placeDep ROOT fast-fifo@1.3.2 OK for: streamx@2.28.1 want: ^1.3.2
+409 silly placeDep ROOT text-decoder@1.2.7 OK for: streamx@2.28.1 want: ^1.1.0
+410 silly placeDep ROOT buffer@5.7.1 OK for: unbzip2-stream@1.4.3 want: ^5.2.1
+411 silly placeDep ROOT through@2.3.8 OK for: unbzip2-stream@1.4.3 want: ^2.3.8
+412 silly fetch manifest base64-js@^1.3.1
+413 silly packumentCache full:https://registry.npmmirror.com/base64-js cache-miss
+414 silly fetch manifest ieee754@^1.1.13
+415 silly packumentCache full:https://registry.npmmirror.com/ieee754 cache-miss
+416 http fetch GET 200 https://registry.npmmirror.com/ieee754 17ms (cache miss)
+417 silly packumentCache full:https://registry.npmmirror.com/ieee754 set size:6119 disposed:false
+418 http fetch GET 200 https://registry.npmmirror.com/base64-js 24ms (cache miss)
+419 silly packumentCache full:https://registry.npmmirror.com/base64-js set size:11923 disposed:false
+420 silly placeDep ROOT base64-js@1.5.1 OK for: buffer@5.7.1 want: ^1.3.1
+421 silly placeDep ROOT ieee754@1.2.1 OK for: buffer@5.7.1 want: ^1.1.13
+422 silly placeDep ROOT cliui@8.0.1 OK for: yargs@17.7.3 want: ^8.0.1
+423 silly placeDep ROOT escalade@3.2.0 OK for: yargs@17.7.3 want: ^3.1.1
+424 silly placeDep ROOT get-caller-file@2.0.5 OK for: yargs@17.7.3 want: ^2.0.5
+425 silly placeDep ROOT require-directory@2.1.1 OK for: yargs@17.7.3 want: ^2.1.1
+426 silly placeDep ROOT string-width@4.2.3 OK for: yargs@17.7.3 want: ^4.2.3
+427 silly placeDep ROOT y18n@5.0.8 OK for: yargs@17.7.3 want: ^5.0.5
+428 silly placeDep ROOT yargs-parser@21.1.1 OK for: yargs@17.7.3 want: ^21.1.1
+429 silly fetch manifest string-width@^4.2.0
+430 silly packumentCache full:https://registry.npmmirror.com/string-width cache-hit
+431 silly fetch manifest strip-ansi@^6.0.1
+432 silly packumentCache full:https://registry.npmmirror.com/strip-ansi cache-miss
+433 silly fetch manifest wrap-ansi@^7.0.0
+434 silly packumentCache full:https://registry.npmmirror.com/wrap-ansi cache-miss
+435 silly fetch manifest emoji-regex@^8.0.0
+436 silly packumentCache full:https://registry.npmmirror.com/emoji-regex cache-miss
+437 silly fetch manifest is-fullwidth-code-point@^3.0.0
+438 silly packumentCache full:https://registry.npmmirror.com/is-fullwidth-code-point cache-miss
+439 silly fetch manifest strip-ansi@^6.0.1
+440 silly packumentCache full:https://registry.npmmirror.com/strip-ansi cache-miss
+441 http fetch GET 200 https://registry.npmmirror.com/wrap-ansi 44ms (cache revalidated)
+442 silly packumentCache full:https://registry.npmmirror.com/wrap-ansi set size:51418 disposed:false
+443 http fetch GET 200 https://registry.npmmirror.com/strip-ansi 44ms (cache revalidated)
+444 silly packumentCache full:https://registry.npmmirror.com/strip-ansi set size:39163 disposed:false
+445 http fetch GET 200 https://registry.npmmirror.com/strip-ansi 46ms (cache revalidated)
+446 silly packumentCache full:https://registry.npmmirror.com/strip-ansi set size:39163 disposed:false
+447 silly packumentCache full:https://registry.npmmirror.com/strip-ansi dispose
+448 http fetch GET 200 https://registry.npmmirror.com/emoji-regex 49ms (cache revalidated)
+449 silly packumentCache full:https://registry.npmmirror.com/emoji-regex set size:81374 disposed:false
+450 http fetch GET 200 https://registry.npmmirror.com/is-fullwidth-code-point 51ms (cache revalidated)
+451 silly packumentCache full:https://registry.npmmirror.com/is-fullwidth-code-point set size:12890 disposed:false
+452 silly placeDep ROOT strip-ansi@6.0.1 OK for: cliui@8.0.1 want: ^6.0.1
+453 silly placeDep ROOT wrap-ansi@7.0.0 OK for: cliui@8.0.1 want: ^7.0.0
+454 silly fetch manifest ansi-regex@^5.0.1
+455 silly packumentCache full:https://registry.npmmirror.com/ansi-regex cache-miss
+456 silly fetch manifest ansi-styles@^4.0.0
+457 silly packumentCache full:https://registry.npmmirror.com/ansi-styles cache-miss
+458 http fetch GET 200 https://registry.npmmirror.com/ansi-styles 14ms (cache revalidated)
+459 silly packumentCache full:https://registry.npmmirror.com/ansi-styles set size:62178 disposed:false
+460 http fetch GET 200 https://registry.npmmirror.com/ansi-regex 15ms (cache revalidated)
+461 silly packumentCache full:https://registry.npmmirror.com/ansi-regex set size:50794 disposed:false
+462 silly placeDep ROOT emoji-regex@8.0.0 OK for: string-width@4.2.3 want: ^8.0.0
+463 silly placeDep ROOT is-fullwidth-code-point@3.0.0 OK for: string-width@4.2.3 want: ^3.0.0
+464 silly placeDep ROOT ansi-regex@5.0.1 OK for: strip-ansi@6.0.1 want: ^5.0.1
+465 silly placeDep ROOT ansi-styles@4.3.0 OK for: wrap-ansi@7.0.0 want: ^4.0.0
+466 silly fetch manifest color-convert@^2.0.1
+467 silly packumentCache full:https://registry.npmmirror.com/color-convert cache-miss
+468 http fetch GET 200 https://registry.npmmirror.com/color-convert 13ms (cache revalidated)
+469 silly packumentCache full:https://registry.npmmirror.com/color-convert set size:68349 disposed:false
+470 silly placeDep ROOT color-convert@2.0.1 OK for: ansi-styles@4.3.0 want: ^2.0.1
+471 silly fetch manifest color-name@~1.1.4
+472 silly packumentCache full:https://registry.npmmirror.com/color-name cache-miss
+473 http fetch GET 200 https://registry.npmmirror.com/color-name 16ms (cache revalidated)
+474 silly packumentCache full:https://registry.npmmirror.com/color-name set size:20338 disposed:false
+475 silly placeDep ROOT color-name@1.1.4 OK for: color-convert@2.0.1 want: ~1.1.4
+476 silly placeDep ROOT buffer-crc32@0.2.13 OK for: yauzl@2.10.0 want: ~0.2.3
+477 silly placeDep ROOT fd-slicer@1.1.0 OK for: yauzl@2.10.0 want: ~1.1.0
+478 silly fetch manifest pend@~1.2.0
+479 silly packumentCache full:https://registry.npmmirror.com/pend cache-miss
+480 http fetch GET 200 https://registry.npmmirror.com/pend 26ms (cache miss)
+481 silly packumentCache full:https://registry.npmmirror.com/pend set size:2272 disposed:false
+482 silly placeDep ROOT pend@1.2.0 OK for: fd-slicer@1.1.0 want: ~1.2.0
+483 silly reify moves {}
+484 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\fsevents
+485 silly reify mark deleted [
+485 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\fsevents'
+485 silly reify ]
+486 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-win32-ia32-msvc
+487 silly reify mark deleted [
+487 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+487 silly reify ]
+488 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-win32-arm64-msvc
+489 silly reify mark deleted [
+489 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+489 silly reify ]
+490 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-openharmony-arm64
+491 silly reify mark deleted [
+491 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-openharmony-arm64'
+491 silly reify ]
+492 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-openbsd-x64
+493 silly reify mark deleted [
+493 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-openbsd-x64'
+493 silly reify ]
+494 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-x64-musl
+495 silly reify mark deleted [
+495 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-x64-musl'
+495 silly reify ]
+496 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-x64-gnu
+497 silly reify mark deleted [
+497 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+497 silly reify ]
+498 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-s390x-gnu
+499 silly reify mark deleted [
+499 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+499 silly reify ]
+500 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-riscv64-musl
+501 silly reify mark deleted [
+501 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+501 silly reify ]
+502 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-riscv64-gnu
+503 silly reify mark deleted [
+503 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+503 silly reify ]
+504 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-ppc64-musl
+505 silly reify mark deleted [
+505 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+505 silly reify ]
+506 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-ppc64-gnu
+507 silly reify mark deleted [
+507 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+507 silly reify ]
+508 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-loong64-musl
+509 silly reify mark deleted [
+509 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+509 silly reify ]
+510 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-loong64-gnu
+511 silly reify mark deleted [
+511 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+511 silly reify ]
+512 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm64-musl
+513 silly reify mark deleted [
+513 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+513 silly reify ]
+514 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm64-gnu
+515 silly reify mark deleted [
+515 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+515 silly reify ]
+516 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm-musleabihf
+517 silly reify mark deleted [
+517 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+517 silly reify ]
+518 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-linux-arm-gnueabihf
+519 silly reify mark deleted [
+519 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+519 silly reify ]
+520 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-freebsd-x64
+521 silly reify mark deleted [
+521 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-freebsd-x64'
+521 silly reify ]
+522 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-freebsd-arm64
+523 silly reify mark deleted [
+523 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-freebsd-arm64'
+523 silly reify ]
+524 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-darwin-x64
+525 silly reify mark deleted [
+525 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-darwin-x64'
+525 silly reify ]
+526 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-darwin-arm64
+527 silly reify mark deleted [
+527 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-darwin-arm64'
+527 silly reify ]
+528 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-x64
+529 silly reify mark deleted [
+529 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-x64'
+529 silly reify ]
+530 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-arm64
+531 silly reify mark deleted [
+531 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-arm64'
+531 silly reify ]
+532 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@rollup\rollup-android-arm-eabi
+533 silly reify mark deleted [
+533 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@rollup\\rollup-android-arm-eabi'
+533 silly reify ]
+534 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\win32-ia32
+535 silly reify mark deleted [
+535 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\win32-ia32'
+535 silly reify ]
+536 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\win32-arm64
+537 silly reify mark deleted [
+537 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\win32-arm64'
+537 silly reify ]
+538 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\sunos-x64
+539 silly reify mark deleted [
+539 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\sunos-x64'
+539 silly reify ]
+540 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openharmony-arm64
+541 silly reify mark deleted [
+541 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openharmony-arm64'
+541 silly reify ]
+542 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openbsd-x64
+543 silly reify mark deleted [
+543 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openbsd-x64'
+543 silly reify ]
+544 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\openbsd-arm64
+545 silly reify mark deleted [
+545 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\openbsd-arm64'
+545 silly reify ]
+546 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\netbsd-x64
+547 silly reify mark deleted [
+547 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\netbsd-x64'
+547 silly reify ]
+548 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\netbsd-arm64
+549 silly reify mark deleted [
+549 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\netbsd-arm64'
+549 silly reify ]
+550 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-x64
+551 silly reify mark deleted [
+551 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-x64'
+551 silly reify ]
+552 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-s390x
+553 silly reify mark deleted [
+553 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-s390x'
+553 silly reify ]
+554 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-riscv64
+555 silly reify mark deleted [
+555 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-riscv64'
+555 silly reify ]
+556 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-ppc64
+557 silly reify mark deleted [
+557 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-ppc64'
+557 silly reify ]
+558 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-mips64el
+559 silly reify mark deleted [
+559 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-mips64el'
+559 silly reify ]
+560 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-loong64
+561 silly reify mark deleted [
+561 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-loong64'
+561 silly reify ]
+562 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-ia32
+563 silly reify mark deleted [
+563 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-ia32'
+563 silly reify ]
+564 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-arm64
+565 silly reify mark deleted [
+565 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-arm64'
+565 silly reify ]
+566 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\linux-arm
+567 silly reify mark deleted [
+567 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\linux-arm'
+567 silly reify ]
+568 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\freebsd-x64
+569 silly reify mark deleted [
+569 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\freebsd-x64'
+569 silly reify ]
+570 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\freebsd-arm64
+571 silly reify mark deleted [
+571 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\freebsd-arm64'
+571 silly reify ]
+572 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\darwin-x64
+573 silly reify mark deleted [
+573 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\darwin-x64'
+573 silly reify ]
+574 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\darwin-arm64
+575 silly reify mark deleted [
+575 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\darwin-arm64'
+575 silly reify ]
+576 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-x64
+577 silly reify mark deleted [
+577 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-x64'
+577 silly reify ]
+578 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-arm64
+579 silly reify mark deleted [
+579 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-arm64'
+579 silly reify ]
+580 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\android-arm
+581 silly reify mark deleted [
+581 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\android-arm'
+581 silly reify ]
+582 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\@esbuild\aix-ppc64
+583 silly reify mark deleted [
+583 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\@esbuild\\aix-ppc64'
+583 silly reify ]
+584 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\win32-ia32
+585 silly reify mark deleted [
+585 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\win32-ia32'
+585 silly reify ]
+586 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\win32-arm64
+587 silly reify mark deleted [
+587 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\win32-arm64'
+587 silly reify ]
+588 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\sunos-x64
+589 silly reify mark deleted [
+589 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\sunos-x64'
+589 silly reify ]
+590 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\openbsd-x64
+591 silly reify mark deleted [
+591 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\openbsd-x64'
+591 silly reify ]
+592 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\netbsd-x64
+593 silly reify mark deleted [
+593 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\netbsd-x64'
+593 silly reify ]
+594 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-x64
+595 silly reify mark deleted [
+595 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-x64'
+595 silly reify ]
+596 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-s390x
+597 silly reify mark deleted [
+597 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-s390x'
+597 silly reify ]
+598 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-riscv64
+599 silly reify mark deleted [
+599 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-riscv64'
+599 silly reify ]
+600 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-ppc64
+601 silly reify mark deleted [
+601 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-ppc64'
+601 silly reify ]
+602 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-mips64el
+603 silly reify mark deleted [
+603 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-mips64el'
+603 silly reify ]
+604 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-loong64
+605 silly reify mark deleted [
+605 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-loong64'
+605 silly reify ]
+606 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-ia32
+607 silly reify mark deleted [
+607 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-ia32'
+607 silly reify ]
+608 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-arm64
+609 silly reify mark deleted [
+609 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm64'
+609 silly reify ]
+610 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\linux-arm
+611 silly reify mark deleted [
+611 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\linux-arm'
+611 silly reify ]
+612 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\freebsd-x64
+613 silly reify mark deleted [
+613 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-x64'
+613 silly reify ]
+614 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\freebsd-arm64
+615 silly reify mark deleted [
+615 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\freebsd-arm64'
+615 silly reify ]
+616 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\darwin-x64
+617 silly reify mark deleted [
+617 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\darwin-x64'
+617 silly reify ]
+618 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\darwin-arm64
+619 silly reify mark deleted [
+619 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\darwin-arm64'
+619 silly reify ]
+620 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-x64
+621 silly reify mark deleted [
+621 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-x64'
+621 silly reify ]
+622 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-arm64
+623 silly reify mark deleted [
+623 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-arm64'
+623 silly reify ]
+624 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\android-arm
+625 silly reify mark deleted [
+625 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\android-arm'
+625 silly reify ]
+626 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\45006\workspace\node_modules\vite\node_modules\@esbuild\aix-ppc64
+627 silly reify mark deleted [
+627 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\45006\\workspace\\node_modules\\vite\\node_modules\\@esbuild\\aix-ppc64'
+627 silly reify ]
+628 http cache pend@https://registry.npmmirror.com/pend/-/pend-1.2.0.tgz 0ms (cache hit)
+629 http cache fd-slicer@https://registry.npmmirror.com/fd-slicer/-/fd-slicer-1.1.0.tgz 0ms (cache hit)
+630 http cache buffer-crc32@https://registry.npmmirror.com/buffer-crc32/-/buffer-crc32-0.2.13.tgz 0ms (cache hit)
+631 http cache ansi-styles@https://registry.npmmirror.com/ansi-styles/-/ansi-styles-4.3.0.tgz 0ms (cache hit)
+632 http cache color-name@https://registry.npmmirror.com/color-name/-/color-name-1.1.4.tgz 0ms (cache hit)
+633 http cache color-convert@https://registry.npmmirror.com/color-convert/-/color-convert-2.0.1.tgz 0ms (cache hit)
+634 http cache emoji-regex@https://registry.npmmirror.com/emoji-regex/-/emoji-regex-8.0.0.tgz 0ms (cache hit)
+635 http cache is-fullwidth-code-point@https://registry.npmmirror.com/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz 0ms (cache hit)
+636 http cache wrap-ansi@https://registry.npmmirror.com/wrap-ansi/-/wrap-ansi-7.0.0.tgz 0ms (cache hit)
+637 http cache ansi-regex@https://registry.npmmirror.com/ansi-regex/-/ansi-regex-5.0.1.tgz 0ms (cache hit)
+638 http cache strip-ansi@https://registry.npmmirror.com/strip-ansi/-/strip-ansi-6.0.1.tgz 0ms (cache hit)
+639 http cache y18n@https://registry.npmmirror.com/y18n/-/y18n-5.0.8.tgz 0ms (cache hit)
+640 http cache yargs-parser@https://registry.npmmirror.com/yargs-parser/-/yargs-parser-21.1.1.tgz 0ms (cache hit)
+641 http cache string-width@https://registry.npmmirror.com/string-width/-/string-width-4.2.3.tgz 0ms (cache hit)
+642 http cache require-directory@https://registry.npmmirror.com/require-directory/-/require-directory-2.1.1.tgz 0ms (cache hit)
+643 http cache get-caller-file@https://registry.npmmirror.com/get-caller-file/-/get-caller-file-2.0.5.tgz 0ms (cache hit)
+644 http cache base64-js@https://registry.npmmirror.com/base64-js/-/base64-js-1.5.1.tgz 0ms (cache hit)
+645 http cache cliui@https://registry.npmmirror.com/cliui/-/cliui-8.0.1.tgz 0ms (cache hit)
+646 http cache escalade@https://registry.npmmirror.com/escalade/-/escalade-3.2.0.tgz 0ms (cache hit)
+647 http cache ieee754@https://registry.npmmirror.com/ieee754/-/ieee754-1.2.1.tgz 0ms (cache hit)
+648 http cache through@https://registry.npmmirror.com/through/-/through-2.3.8.tgz 0ms (cache hit)
+649 http cache fast-fifo@https://registry.npmmirror.com/fast-fifo/-/fast-fifo-1.3.2.tgz 0ms (cache hit)
+650 http cache buffer@https://registry.npmmirror.com/buffer/-/buffer-5.7.1.tgz 0ms (cache hit)
+651 http cache text-decoder@https://registry.npmmirror.com/text-decoder/-/text-decoder-1.2.7.tgz 0ms (cache hit)
+652 http cache bare-buffer@https://registry.npmmirror.com/bare-buffer/-/bare-buffer-3.7.4.tgz 0ms (cache hit)
+653 http cache teex@https://registry.npmmirror.com/teex/-/teex-1.0.1.tgz 0ms (cache hit)
+654 http cache events-universal@https://registry.npmmirror.com/events-universal/-/events-universal-1.0.1.tgz 0ms (cache hit)
+655 http cache bare-stream@https://registry.npmmirror.com/bare-stream/-/bare-stream-2.13.4.tgz 0ms (cache hit)
+656 http cache streamx@https://registry.npmmirror.com/streamx/-/streamx-2.28.1.tgz 0ms (cache hit)
+657 http cache bare-url@https://registry.npmmirror.com/bare-url/-/bare-url-2.7.0.tgz 0ms (cache hit)
+658 http cache bare-events@https://registry.npmmirror.com/bare-events/-/bare-events-2.10.3.tgz 0ms (cache hit)
+659 http cache b4a@https://registry.npmmirror.com/b4a/-/b4a-1.9.1.tgz 0ms (cache hit)
+660 http cache tar-stream@https://registry.npmmirror.com/tar-stream/-/tar-stream-3.3.0.tgz 0ms (cache hit)
+661 http cache bare-fs@https://registry.npmmirror.com/bare-fs/-/bare-fs-4.8.8.tgz 0ms (cache hit)
+662 http cache smart-buffer@https://registry.npmmirror.com/smart-buffer/-/smart-buffer-4.2.0.tgz 0ms (cache hit)
+663 http cache bare-path@https://registry.npmmirror.com/bare-path/-/bare-path-3.1.3.tgz 0ms (cache hit)
+664 http cache socks@https://registry.npmmirror.com/socks/-/socks-2.8.11.tgz 0ms (cache hit)
+665 http cache wrappy@https://registry.npmmirror.com/wrappy/-/wrappy-1.0.2.tgz 0ms (cache hit)
+666 http cache source-map@https://registry.npmmirror.com/source-map/-/source-map-0.6.1.tgz 0ms (cache hit)
+667 http cache ip-address@https://registry.npmmirror.com/ip-address/-/ip-address-10.7.7.tgz 0ms (cache hit)
+668 http cache end-of-stream@https://registry.npmmirror.com/end-of-stream/-/end-of-stream-1.4.5.tgz 0ms (cache hit)
+669 http cache once@https://registry.npmmirror.com/once/-/once-1.4.0.tgz 0ms (cache hit)
+670 http cache esutils@https://registry.npmmirror.com/esutils/-/esutils-2.0.3.tgz 0ms (cache hit)
+671 http cache tslib@https://registry.npmmirror.com/tslib/-/tslib-2.9.1.tgz 0ms (cache hit)
+672 http cache estraverse@https://registry.npmmirror.com/estraverse/-/estraverse-5.3.0.tgz 0ms (cache hit)
+673 http cache esprima@https://registry.npmmirror.com/esprima/-/esprima-4.0.1.tgz 0ms (cache hit)
+674 http cache netmask@https://registry.npmmirror.com/netmask/-/netmask-2.1.2.tgz 0ms (cache hit)
+675 http cache ast-types@https://registry.npmmirror.com/ast-types/-/ast-types-0.13.4.tgz 0ms (cache hit)
+676 http cache @tootallnate/quickjs-emscripten@https://registry.npmmirror.com/@tootallnate/quickjs-emscripten/-/quickjs-emscripten-0.23.0.tgz 0ms (cache hit)
+677 http cache escodegen@https://registry.npmmirror.com/escodegen/-/escodegen-2.1.0.tgz 0ms (cache hit)
+678 http cache degenerator@https://registry.npmmirror.com/degenerator/-/degenerator-5.0.1.tgz 0ms (cache hit)
+679 http cache basic-ftp@https://registry.npmmirror.com/basic-ftp/-/basic-ftp-5.3.1.tgz 0ms (cache hit)
+680 http cache data-uri-to-buffer@https://registry.npmmirror.com/data-uri-to-buffer/-/data-uri-to-buffer-6.0.2.tgz 0ms (cache hit)
+681 http cache pac-resolver@https://registry.npmmirror.com/pac-resolver/-/pac-resolver-7.0.1.tgz 0ms (cache hit)
+682 http cache get-uri@https://registry.npmmirror.com/get-uri/-/get-uri-6.0.5.tgz 0ms (cache hit)
+683 http cache proxy-from-env@https://registry.npmmirror.com/proxy-from-env/-/proxy-from-env-1.1.0.tgz 0ms (cache hit)
+684 http cache socks-proxy-agent@https://registry.npmmirror.com/socks-proxy-agent/-/socks-proxy-agent-8.0.5.tgz 0ms (cache hit)
+685 http cache pac-proxy-agent@https://registry.npmmirror.com/pac-proxy-agent/-/pac-proxy-agent-7.2.0.tgz 0ms (cache hit)
+686 http cache agent-base@https://registry.npmmirror.com/agent-base/-/agent-base-7.1.4.tgz 0ms (cache hit)
+687 http cache lru-cache@https://registry.npmmirror.com/lru-cache/-/lru-cache-7.18.3.tgz 0ms (cache hit)
+688 http cache https-proxy-agent@https://registry.npmmirror.com/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz 0ms (cache hit)
+689 http cache http-proxy-agent@https://registry.npmmirror.com/http-proxy-agent/-/http-proxy-agent-7.0.2.tgz 0ms (cache hit)
+690 http cache pump@https://registry.npmmirror.com/pump/-/pump-3.0.4.tgz 0ms (cache hit)
+691 http cache yauzl@https://registry.npmmirror.com/yauzl/-/yauzl-2.10.0.tgz 0ms (cache hit)
+692 http cache @types/node@https://registry.npmmirror.com/@types/node/-/node-26.6.11.tgz 0ms (cache hit)
+693 http cache @types/yauzl@https://registry.npmmirror.com/@types/yauzl/-/yauzl-2.10.3.tgz 0ms (cache hit)
+694 http cache undici-types@https://registry.npmmirror.com/undici-types/-/undici-types-8.9.0.tgz 0ms (cache hit)
+695 http cache ms@https://registry.npmmirror.com/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+696 http cache zod@https://registry.npmmirror.com/zod/-/zod-3.23.8.tgz 0ms (cache hit)
+697 http cache get-stream@https://registry.npmmirror.com/get-stream/-/get-stream-5.2.0.tgz 0ms (cache hit)
+698 http cache mitt@https://registry.npmmirror.com/mitt/-/mitt-3.0.1.tgz 0ms (cache hit)
+699 http cache yargs@https://registry.npmmirror.com/yargs/-/yargs-17.7.3.tgz 0ms (cache hit)
+700 http cache semver@https://registry.npmmirror.com/semver/-/semver-7.8.6.tgz 0ms (cache hit)
+701 http cache unbzip2-stream@https://registry.npmmirror.com/unbzip2-stream/-/unbzip2-stream-1.4.3.tgz 0ms (cache hit)
+702 http cache tar-fs@https://registry.npmmirror.com/tar-fs/-/tar-fs-3.1.4.tgz 0ms (cache hit)
+703 http cache extract-zip@https://registry.npmmirror.com/extract-zip/-/extract-zip-2.0.1.tgz 0ms (cache hit)
+704 http cache progress@https://registry.npmmirror.com/progress/-/progress-2.0.3.tgz 0ms (cache hit)
+705 http cache proxy-agent@https://registry.npmmirror.com/proxy-agent/-/proxy-agent-6.5.0.tgz 0ms (cache hit)
+706 http cache debug@https://registry.npmmirror.com/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+707 http cache ws@https://registry.npmmirror.com/ws/-/ws-8.23.1.tgz 0ms (cache hit)
+708 silly tarball no local data for pend@https://registry.npmmirror.com/pend/-/pend-1.2.0.tgz. Extracting by manifest.
+709 http cache @puppeteer/browsers@https://registry.npmmirror.com/@puppeteer/browsers/-/browsers-2.6.1.tgz 0ms (cache hit)
+710 http cache typed-query-selector@https://registry.npmmirror.com/typed-query-selector/-/typed-query-selector-2.12.4.tgz 0ms (cache hit)
+711 http cache devtools-protocol@https://registry.npmmirror.com/devtools-protocol/-/devtools-protocol-0.0.1367902.tgz 0ms (cache hit)
+712 http cache puppeteer-core@https://registry.npmmirror.com/puppeteer-core/-/puppeteer-core-23.11.1.tgz 0ms (cache hit)
+713 http cache chromium-bidi@https://registry.npmmirror.com/chromium-bidi/-/chromium-bidi-0.11.0.tgz 0ms (cache hit)
+714 silly tarball no local data for fd-slicer@https://registry.npmmirror.com/fd-slicer/-/fd-slicer-1.1.0.tgz. Extracting by manifest.
+715 silly tarball no local data for buffer-crc32@https://registry.npmmirror.com/buffer-crc32/-/buffer-crc32-0.2.13.tgz. Extracting by manifest.
+716 silly tarball no local data for base64-js@https://registry.npmmirror.com/base64-js/-/base64-js-1.5.1.tgz. Extracting by manifest.
+717 silly tarball no local data for ieee754@https://registry.npmmirror.com/ieee754/-/ieee754-1.2.1.tgz. Extracting by manifest.
+718 silly tarball no local data for through@https://registry.npmmirror.com/through/-/through-2.3.8.tgz. Extracting by manifest.
+719 silly tarball no local data for text-decoder@https://registry.npmmirror.com/text-decoder/-/text-decoder-1.2.7.tgz. Extracting by manifest.
+720 silly tarball no local data for fast-fifo@https://registry.npmmirror.com/fast-fifo/-/fast-fifo-1.3.2.tgz. Extracting by manifest.
+721 silly tarball no local data for buffer@https://registry.npmmirror.com/buffer/-/buffer-5.7.1.tgz. Extracting by manifest.
+722 silly tarball no local data for bare-buffer@https://registry.npmmirror.com/bare-buffer/-/bare-buffer-3.7.4.tgz. Extracting by manifest.
+723 silly tarball no local data for teex@https://registry.npmmirror.com/teex/-/teex-1.0.1.tgz. Extracting by manifest.
+724 silly tarball no local data for bare-stream@https://registry.npmmirror.com/bare-stream/-/bare-stream-2.13.4.tgz. Extracting by manifest.
+725 silly tarball no local data for events-universal@https://registry.npmmirror.com/events-universal/-/events-universal-1.0.1.tgz. Extracting by manifest.
+726 silly tarball no local data for streamx@https://registry.npmmirror.com/streamx/-/streamx-2.28.1.tgz. Extracting by manifest.
+727 silly tarball no local data for b4a@https://registry.npmmirror.com/b4a/-/b4a-1.9.1.tgz. Extracting by manifest.
+728 silly tarball no local data for bare-url@https://registry.npmmirror.com/bare-url/-/bare-url-2.7.0.tgz. Extracting by manifest.
+729 silly tarball no local data for bare-events@https://registry.npmmirror.com/bare-events/-/bare-events-2.10.3.tgz. Extracting by manifest.
+730 silly tarball no local data for smart-buffer@https://registry.npmmirror.com/smart-buffer/-/smart-buffer-4.2.0.tgz. Extracting by manifest.
+731 silly tarball no local data for bare-fs@https://registry.npmmirror.com/bare-fs/-/bare-fs-4.8.8.tgz. Extracting by manifest.
+732 silly tarball no local data for tar-stream@https://registry.npmmirror.com/tar-stream/-/tar-stream-3.3.0.tgz. Extracting by manifest.
+733 silly tarball no local data for source-map@https://registry.npmmirror.com/source-map/-/source-map-0.6.1.tgz. Extracting by manifest.
+734 silly tarball no local data for bare-path@https://registry.npmmirror.com/bare-path/-/bare-path-3.1.3.tgz. Extracting by manifest.
+735 silly tarball no local data for end-of-stream@https://registry.npmmirror.com/end-of-stream/-/end-of-stream-1.4.5.tgz. Extracting by manifest.
+736 silly tarball no local data for socks@https://registry.npmmirror.com/socks/-/socks-2.8.11.tgz. Extracting by manifest.
+737 silly tarball no local data for tslib@https://registry.npmmirror.com/tslib/-/tslib-2.9.1.tgz. Extracting by manifest.
+738 silly tarball no local data for esutils@https://registry.npmmirror.com/esutils/-/esutils-2.0.3.tgz. Extracting by manifest.
+739 silly tarball no local data for netmask@https://registry.npmmirror.com/netmask/-/netmask-2.1.2.tgz. Extracting by manifest.
+740 silly tarball no local data for ast-types@https://registry.npmmirror.com/ast-types/-/ast-types-0.13.4.tgz. Extracting by manifest.
+741 silly tarball no local data for estraverse@https://registry.npmmirror.com/estraverse/-/estraverse-5.3.0.tgz. Extracting by manifest.
+742 silly tarball no local data for esprima@https://registry.npmmirror.com/esprima/-/esprima-4.0.1.tgz. Extracting by manifest.
+743 silly tarball no local data for degenerator@https://registry.npmmirror.com/degenerator/-/degenerator-5.0.1.tgz. Extracting by manifest.
+744 silly tarball no local data for @tootallnate/quickjs-emscripten@https://registry.npmmirror.com/@tootallnate/quickjs-emscripten/-/quickjs-emscripten-0.23.0.tgz. Extracting by manifest.
+745 silly tarball no local data for escodegen@https://registry.npmmirror.com/escodegen/-/escodegen-2.1.0.tgz. Extracting by manifest.
+746 silly tarball no local data for data-uri-to-buffer@https://registry.npmmirror.com/data-uri-to-buffer/-/data-uri-to-buffer-6.0.2.tgz. Extracting by manifest.
+747 silly tarball no local data for proxy-from-env@https://registry.npmmirror.com/proxy-from-env/-/proxy-from-env-1.1.0.tgz. Extracting by manifest.
+748 silly tarball no local data for basic-ftp@https://registry.npmmirror.com/basic-ftp/-/basic-ftp-5.3.1.tgz. Extracting by manifest.
+749 silly tarball no local data for socks-proxy-agent@https://registry.npmmirror.com/socks-proxy-agent/-/socks-proxy-agent-8.0.5.tgz. Extracting by manifest.
+750 silly tarball no local data for pac-resolver@https://registry.npmmirror.com/pac-resolver/-/pac-resolver-7.0.1.tgz. Extracting by manifest.
+751 silly tarball no local data for get-uri@https://registry.npmmirror.com/get-uri/-/get-uri-6.0.5.tgz. Extracting by manifest.
+752 silly tarball no local data for pac-proxy-agent@https://registry.npmmirror.com/pac-proxy-agent/-/pac-proxy-agent-7.2.0.tgz. Extracting by manifest.
+753 silly tarball no local data for agent-base@https://registry.npmmirror.com/agent-base/-/agent-base-7.1.4.tgz. Extracting by manifest.
+754 silly tarball no local data for lru-cache@https://registry.npmmirror.com/lru-cache/-/lru-cache-7.18.3.tgz. Extracting by manifest.
+755 silly tarball no local data for https-proxy-agent@https://registry.npmmirror.com/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz. Extracting by manifest.
+756 silly tarball no local data for http-proxy-agent@https://registry.npmmirror.com/http-proxy-agent/-/http-proxy-agent-7.0.2.tgz. Extracting by manifest.
+757 silly tarball no local data for pump@https://registry.npmmirror.com/pump/-/pump-3.0.4.tgz. Extracting by manifest.
+758 silly tarball no local data for yauzl@https://registry.npmmirror.com/yauzl/-/yauzl-2.10.0.tgz. Extracting by manifest.
+759 silly tarball no local data for @types/yauzl@https://registry.npmmirror.com/@types/yauzl/-/yauzl-2.10.3.tgz. Extracting by manifest.
+760 silly tarball no local data for zod@https://registry.npmmirror.com/zod/-/zod-3.23.8.tgz. Extracting by manifest.
+761 silly tarball no local data for get-stream@https://registry.npmmirror.com/get-stream/-/get-stream-5.2.0.tgz. Extracting by manifest.
+762 silly tarball no local data for mitt@https://registry.npmmirror.com/mitt/-/mitt-3.0.1.tgz. Extracting by manifest.
+763 silly tarball no local data for semver@https://registry.npmmirror.com/semver/-/semver-7.8.6.tgz. Extracting by manifest.
+764 silly tarball no local data for unbzip2-stream@https://registry.npmmirror.com/unbzip2-stream/-/unbzip2-stream-1.4.3.tgz. Extracting by manifest.
+765 silly tarball no local data for tar-fs@https://registry.npmmirror.com/tar-fs/-/tar-fs-3.1.4.tgz. Extracting by manifest.
+766 silly tarball no local data for extract-zip@https://registry.npmmirror.com/extract-zip/-/extract-zip-2.0.1.tgz. Extracting by manifest.
+767 silly tarball no local data for progress@https://registry.npmmirror.com/progress/-/progress-2.0.3.tgz. Extracting by manifest.
+768 silly tarball no local data for proxy-agent@https://registry.npmmirror.com/proxy-agent/-/proxy-agent-6.5.0.tgz. Extracting by manifest.
+769 silly tarball no local data for ws@https://registry.npmmirror.com/ws/-/ws-8.23.1.tgz. Extracting by manifest.
+770 silly tarball no local data for @puppeteer/browsers@https://registry.npmmirror.com/@puppeteer/browsers/-/browsers-2.6.1.tgz. Extracting by manifest.
+771 silly tarball no local data for typed-query-selector@https://registry.npmmirror.com/typed-query-selector/-/typed-query-selector-2.12.4.tgz. Extracting by manifest.
+772 silly tarball no local data for devtools-protocol@https://registry.npmmirror.com/devtools-protocol/-/devtools-protocol-0.0.1367902.tgz. Extracting by manifest.
+773 silly tarball no local data for puppeteer-core@https://registry.npmmirror.com/puppeteer-core/-/puppeteer-core-23.11.1.tgz. Extracting by manifest.
+774 silly tarball no local data for chromium-bidi@https://registry.npmmirror.com/chromium-bidi/-/chromium-bidi-0.11.0.tgz. Extracting by manifest.
+775 http fetch GET 200 https://cdn.npmmirror.com/packages/ieee754/1.2.1/ieee754-1.2.1.tgz 249ms (cache miss)
+776 http fetch GET 200 https://cdn.npmmirror.com/packages/buffer-crc32/0.2.13/buffer-crc32-0.2.13.tgz 308ms (cache miss)
+777 http fetch GET 200 https://cdn.npmmirror.com/packages/base64-js/1.5.1/base64-js-1.5.1.tgz 362ms (cache miss)
+778 http fetch GET 200 https://cdn.npmmirror.com/packages/pend/1.2.0/pend-1.2.0.tgz 405ms (cache miss)
+779 http fetch GET 200 https://cdn.npmmirror.com/packages/text-decoder/1.2.7/text-decoder-1.2.7.tgz 419ms (cache miss)
+780 http fetch GET 200 https://cdn.npmmirror.com/packages/teex/1.0.1/teex-1.0.1.tgz 419ms (cache miss)
+781 http fetch GET 200 https://cdn.npmmirror.com/packages/tar-stream/3.3.0/tar-stream-3.3.0.tgz 426ms (cache miss)
+782 http fetch GET 200 https://cdn.npmmirror.com/packages/end-of-stream/1.4.5/end-of-stream-1.4.5.tgz 428ms (cache miss)
+783 http fetch GET 200 https://cdn.npmmirror.com/packages/streamx/2.28.1/streamx-2.28.1.tgz 431ms (cache miss)
+784 http fetch GET 200 https://cdn.npmmirror.com/packages/events-universal/1.0.1/events-universal-1.0.1.tgz 519ms (cache miss)
+785 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/yauzl/2.10.3/yauzl-2.10.3.tgz 515ms (cache miss)
+786 http fetch GET 200 https://cdn.npmmirror.com/packages/fd-slicer/1.1.0/fd-slicer-1.1.0.tgz 533ms (cache miss)
+787 http fetch GET 200 https://cdn.npmmirror.com/packages/yauzl/2.10.0/yauzl-2.10.0.tgz 543ms (cache miss)
+788 http fetch GET 200 https://cdn.npmmirror.com/packages/estraverse/5.3.0/estraverse-5.3.0.tgz 581ms (cache miss)
+789 http fetch GET 200 https://cdn.npmmirror.com/packages/typed-query-selector/2.12.4/typed-query-selector-2.12.4.tgz 575ms (cache miss)
+790 http fetch GET 200 https://cdn.npmmirror.com/packages/fast-fifo/1.3.2/fast-fifo-1.3.2.tgz 648ms (cache miss)
+791 http fetch GET 200 https://cdn.npmmirror.com/packages/buffer/5.7.1/buffer-5.7.1.tgz 650ms (cache miss)
+792 http fetch GET 200 https://cdn.npmmirror.com/packages/proxy-from-env/1.1.0/proxy-from-env-1.1.0.tgz 643ms (cache miss)
+793 http fetch GET 200 https://cdn.npmmirror.com/packages/tar-fs/3.1.4/tar-fs-3.1.4.tgz 638ms (cache miss)
+794 http fetch GET 200 https://cdn.npmmirror.com/packages/get-stream/5.2.0/get-stream-5.2.0.tgz 640ms (cache miss)
+795 http fetch GET 200 https://cdn.npmmirror.com/packages/esutils/2.0.3/esutils-2.0.3.tgz 648ms (cache miss)
+796 http fetch GET 200 https://cdn.npmmirror.com/packages/escodegen/2.1.0/escodegen-2.1.0.tgz 646ms (cache miss)
+797 http fetch GET 200 https://cdn.npmmirror.com/packages/through/2.3.8/through-2.3.8.tgz 658ms (cache miss)
+798 http fetch GET 200 https://cdn.npmmirror.com/packages/bare-events/2.10.3/bare-events-2.10.3.tgz 672ms (cache miss)
+799 http fetch GET 200 https://cdn.npmmirror.com/packages/extract-zip/2.0.1/extract-zip-2.0.1.tgz 661ms (cache miss)
+800 http fetch GET 200 https://cdn.npmmirror.com/packages/bare-stream/2.13.4/bare-stream-2.13.4.tgz 707ms (cache miss)
+801 http fetch GET 200 https://cdn.npmmirror.com/packages/socks-proxy-agent/8.0.5/socks-proxy-agent-8.0.5.tgz 728ms (cache miss)
+802 http fetch GET 200 https://cdn.npmmirror.com/packages/progress/2.0.3/progress-2.0.3.tgz 888ms (cache miss)
+803 http fetch GET 200 https://cdn.npmmirror.com/packages/netmask/2.1.2/netmask-2.1.2.tgz 927ms (cache miss)
+804 http fetch GET 200 https://cdn.npmmirror.com/packages/lru-cache/7.18.3/lru-cache-7.18.3.tgz 940ms (cache miss)
+805 http fetch GET 200 https://cdn.npmmirror.com/packages/pac-proxy-agent/7.2.0/pac-proxy-agent-7.2.0.tgz 943ms (cache miss)
+806 http fetch GET 200 https://cdn.npmmirror.com/packages/http-proxy-agent/7.0.2/http-proxy-agent-7.0.2.tgz 968ms (cache miss)
+807 http fetch GET 200 https://cdn.npmmirror.com/packages/unbzip2-stream/1.4.3/unbzip2-stream-1.4.3.tgz 969ms (cache miss)
+808 http fetch GET 200 https://cdn.npmmirror.com/packages/proxy-agent/6.5.0/proxy-agent-6.5.0.tgz 997ms (cache miss)
+809 http fetch GET 200 https://cdn.npmmirror.com/packages/pump/3.0.4/pump-3.0.4.tgz 1001ms (cache miss)
+810 http fetch GET 200 https://cdn.npmmirror.com/packages/b4a/1.9.1/b4a-1.9.1.tgz 1011ms (cache miss)
+811 http fetch GET 200 https://cdn.npmmirror.com/packages/mitt/3.0.1/mitt-3.0.1.tgz 1000ms (cache miss)
+812 http fetch GET 200 https://cdn.npmmirror.com/packages/esprima/4.0.1/esprima-4.0.1.tgz 1097ms (cache miss)
+813 http fetch GET 200 https://cdn.npmmirror.com/packages/agent-base/7.1.4/agent-base-7.1.4.tgz 1095ms (cache miss)
+814 http fetch GET 200 https://cdn.npmmirror.com/packages/https-proxy-agent/7.0.6/https-proxy-agent-7.0.6.tgz 1095ms (cache miss)
+815 http fetch GET 200 https://cdn.npmmirror.com/packages/tslib/2.9.1/tslib-2.9.1.tgz 1144ms (cache miss)
+816 http fetch GET 200 https://cdn.npmmirror.com/packages/degenerator/5.0.1/degenerator-5.0.1.tgz 1143ms (cache miss)
+817 http fetch GET 200 https://cdn.npmmirror.com/packages/smart-buffer/4.2.0/smart-buffer-4.2.0.tgz 1175ms (cache miss)
+818 http fetch GET 200 https://cdn.npmmirror.com/packages/data-uri-to-buffer/6.0.2/data-uri-to-buffer-6.0.2.tgz 1175ms (cache miss)
+819 http fetch GET 200 https://cdn.npmmirror.com/packages/ws/8.23.1/ws-8.23.1.tgz 1502ms (cache miss)
+820 http fetch GET 200 https://cdn.npmmirror.com/packages/get-uri/6.0.5/get-uri-6.0.5.tgz 2613ms (cache miss)
+821 http fetch GET 200 https://cdn.npmmirror.com/packages/basic-ftp/5.3.1/basic-ftp-5.3.1.tgz 2630ms (cache miss)
+822 http fetch GET 200 https://cdn.npmmirror.com/packages/source-map/0.6.1/source-map-0.6.1.tgz 2771ms (cache miss)
+823 http fetch GET 200 https://cdn.npmmirror.com/packages/socks/2.8.11/socks-2.8.11.tgz 2884ms (cache miss)
+824 http fetch GET 200 https://cdn.npmmirror.com/packages/bare-fs/4.8.8/bare-fs-4.8.8.tgz 3282ms (cache miss)
+825 http fetch GET 200 https://cdn.npmmirror.com/packages/semver/7.8.6/semver-7.8.6.tgz 3274ms (cache miss)
+826 http fetch GET 200 https://cdn.npmmirror.com/packages/bare-path/3.1.3/bare-path-3.1.3.tgz 3325ms (cache miss)
+827 http fetch GET 200 https://cdn.npmmirror.com/packages/bare-buffer/3.7.4/bare-buffer-3.7.4.tgz 3333ms (cache miss)
+828 http fetch GET 200 https://cdn.npmmirror.com/packages/zod/3.23.8/zod-3.23.8.tgz 3380ms (cache miss)
+829 http fetch GET 200 https://cdn.npmmirror.com/packages/ast-types/0.13.4/ast-types-0.13.4.tgz 3386ms (cache miss)
+830 http fetch GET 200 https://cdn.npmmirror.com/packages/pac-resolver/7.0.1/pac-resolver-7.0.1.tgz 3384ms (cache miss)
+831 http fetch GET 200 https://cdn.npmmirror.com/packages/devtools-protocol/0.0.1367902/devtools-protocol-0.0.1367902.tgz 3378ms (cache miss)
+832 http fetch GET 200 https://cdn.npmmirror.com/packages/%40tootallnate/quickjs-emscripten/0.23.0/quickjs-emscripten-0.23.0.tgz 3746ms (cache miss)
+833 http fetch GET 200 https://cdn.npmmirror.com/packages/bare-url/2.7.0/bare-url-2.7.0.tgz 3791ms (cache miss)
+834 http fetch GET 200 https://cdn.npmmirror.com/packages/%40puppeteer/browsers/2.6.1/browsers-2.6.1.tgz 4034ms (cache miss)
+835 http fetch GET 200 https://cdn.npmmirror.com/packages/chromium-bidi/0.11.0/chromium-bidi-0.11.0.tgz 5046ms (cache miss)
+836 http fetch GET 200 https://cdn.npmmirror.com/packages/puppeteer-core/23.11.1/puppeteer-core-23.11.1.tgz 6561ms (cache miss)
+837 silly ADD node_modules/pend
+838 silly ADD node_modules/fd-slicer
+839 silly ADD node_modules/buffer-crc32
+840 silly ADD node_modules/color-name
+841 silly ADD node_modules/color-convert
+842 silly ADD node_modules/ansi-styles
+843 silly ADD node_modules/ansi-regex
+844 silly ADD node_modules/is-fullwidth-code-point
+845 silly ADD node_modules/emoji-regex
+846 silly ADD node_modules/wrap-ansi
+847 silly ADD node_modules/strip-ansi
+848 silly ADD node_modules/yargs-parser
+849 silly ADD node_modules/y18n
+850 silly ADD node_modules/string-width
+851 silly ADD node_modules/require-directory
+852 silly ADD node_modules/get-caller-file
+853 silly ADD node_modules/escalade
+854 silly ADD node_modules/cliui
+855 silly ADD node_modules/ieee754
+856 silly ADD node_modules/base64-js
+857 silly ADD node_modules/through
+858 silly ADD node_modules/buffer
+859 silly ADD node_modules/text-decoder
+860 silly ADD node_modules/fast-fifo
+861 silly ADD node_modules/events-universal
+862 silly ADD node_modules/bare-buffer
+863 silly ADD node_modules/teex
+864 silly ADD node_modules/streamx
+865 silly ADD node_modules/b4a
+866 silly ADD node_modules/bare-url
+867 silly ADD node_modules/bare-stream
+868 silly ADD node_modules/bare-events
+869 silly ADD node_modules/tar-stream
+870 silly ADD node_modules/bare-path
+871 silly ADD node_modules/bare-fs
+872 silly ADD node_modules/smart-buffer
+873 silly ADD node_modules/ip-address
+874 silly ADD node_modules/socks
+875 silly ADD node_modules/wrappy
+876 silly ADD node_modules/once
+877 silly ADD node_modules/end-of-stream
+878 silly ADD node_modules/source-map
+879 silly ADD node_modules/esutils
+880 silly ADD node_modules/estraverse
+881 silly ADD node_modules/tslib
+882 silly ADD node_modules/esprima
+883 silly ADD node_modules/escodegen
+884 silly ADD node_modules/ast-types
+885 silly ADD node_modules/netmask
+886 silly ADD node_modules/degenerator
+887 silly ADD node_modules/data-uri-to-buffer
+888 silly ADD node_modules/basic-ftp
+889 silly ADD node_modules/pac-resolver
+890 silly ADD node_modules/get-uri
+891 silly ADD node_modules/@tootallnate/quickjs-emscripten
+892 silly ADD node_modules/socks-proxy-agent
+893 silly ADD node_modules/proxy-from-env
+894 silly ADD node_modules/pac-proxy-agent
+895 silly ADD node_modules/lru-cache
+896 silly ADD node_modules/https-proxy-agent
+897 silly ADD node_modules/http-proxy-agent
+898 silly ADD node_modules/agent-base
+899 silly ADD node_modules/pump
+900 silly ADD node_modules/undici-types
+901 silly ADD node_modules/@types/node
+902 silly ADD node_modules/yauzl
+903 silly ADD node_modules/get-stream
+904 silly ADD node_modules/@types/yauzl
+905 silly ADD node_modules/ms
+906 silly ADD node_modules/zod
+907 silly ADD node_modules/mitt
+908 silly ADD node_modules/yargs
+909 silly ADD node_modules/unbzip2-stream
+910 silly ADD node_modules/tar-fs
+911 silly ADD node_modules/semver
+912 silly ADD node_modules/proxy-agent
+913 silly ADD node_modules/progress
+914 silly ADD node_modules/extract-zip
+915 silly ADD node_modules/ws
+916 silly ADD node_modules/typed-query-selector
+917 silly ADD node_modules/debug
+918 silly ADD node_modules/devtools-protocol
+919 silly ADD node_modules/chromium-bidi
+920 silly ADD node_modules/@puppeteer/browsers
+921 silly ADD node_modules/puppeteer-core
+922 silly ADD
+923 silly ADD
+924 silly ADD
+925 silly ADD
+926 silly ADD
+927 silly ADD
+928 silly ADD
+929 silly ADD
+930 silly ADD
+931 silly ADD
+932 silly ADD
+933 silly ADD
+934 silly ADD
+935 silly ADD
+936 silly ADD
+937 silly ADD
+938 silly ADD
+939 silly ADD
+940 silly ADD
+941 silly ADD
+942 silly ADD
+943 silly ADD
+944 silly ADD
+945 silly ADD
+946 silly ADD
+947 silly ADD
+948 silly ADD
+949 silly ADD
+950 silly ADD
+951 silly ADD
+952 silly ADD
+953 silly ADD
+954 silly ADD
+955 silly ADD
+956 silly ADD
+957 silly ADD
+958 silly ADD
+959 silly ADD
+960 silly ADD
+961 silly ADD
+962 silly ADD
+963 silly ADD
+964 silly ADD
+965 silly ADD
+966 silly ADD
+967 silly ADD
+968 silly ADD
+969 silly ADD
+970 silly ADD
+971 silly ADD
+972 silly ADD
+973 silly ADD
+974 silly ADD
+975 silly ADD
+976 silly ADD
+977 silly ADD
+978 silly ADD
+979 silly ADD
+980 silly ADD
+981 silly ADD
+982 silly ADD
+983 silly ADD
+984 silly ADD
+985 silly ADD
+986 silly ADD
+987 silly ADD
+988 silly ADD
+989 silly ADD
+990 silly ADD
+991 silly ADD
+992 silly ADD
+993 silly ADD
+994 verbose cwd D:\work\biaozhu\userFeedBack\task-data\45006\workspace
+995 verbose os Windows_NT 10.0.26200
+996 verbose node v22.21.0
+997 verbose npm  v10.9.4
+998 verbose exit 0
+999 info ok
